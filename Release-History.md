@@ -1,5 +1,6 @@
 ## Commits since [v0.1.1-beta1](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta1)
 
+- test(transfer): handle keepalives during manifest pagination \[skip ci\] ([9f9bc71](https://github.com/jakepanlilio2000/DeskBolt/commit/9f9bc71))
 - fix(sync): keep compare results tied to selected exclusions \[skip ci\] ([7675786](https://github.com/jakepanlilio2000/DeskBolt/commit/7675786))
 - docs(files): explain transfer resume and folder exclusions ([5af2971](https://github.com/jakepanlilio2000/DeskBolt/commit/5af2971))
 - feat(transfer): resume verified upload and download checkpoints ([39875b5](https://github.com/jakepanlilio2000/DeskBolt/commit/39875b5))
