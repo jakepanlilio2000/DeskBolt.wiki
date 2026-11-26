@@ -1,5 +1,12 @@
 ## Commits since [v0.1.1-beta1](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta1)
 
+- docs(readme): explain monitor workspaces and host privacy controls ([27a5b97](https://github.com/jakepanlilio2000/DeskBolt/commit/27a5b97))
+- fix(workspace): preserve pointer routing and refresh dropped displays ([3a5e783](https://github.com/jakepanlilio2000/DeskBolt/commit/3a5e783))
+- feat(display): discover and capture headless desktop outputs ([6fe94e1](https://github.com/jakepanlilio2000/DeskBolt/commit/6fe94e1))
+- fix(display): keep native mode selection warning-free ([6d90374](https://github.com/jakepanlilio2000/DeskBolt/commit/6d90374))
+- feat(privacy): add host-approved curtain and local input controls ([887bce7](https://github.com/jakepanlilio2000/DeskBolt/commit/887bce7))
+- feat(display): match viewer size with temporary host display modes ([55babee](https://github.com/jakepanlilio2000/DeskBolt/commit/55babee))
+- feat(viewer): stitch remote displays and open native monitor windows ([8017e98](https://github.com/jakepanlilio2000/DeskBolt/commit/8017e98))
 - docs(readme): describe adaptive video and the quality HUD ([bc24441](https://github.com/jakepanlilio2000/DeskBolt/commit/bc24441))
 - feat(video): negotiate Android hardware codecs through the NDK ([ca89b5f](https://github.com/jakepanlilio2000/DeskBolt/commit/ca89b5f))
 - feat(video): route Linux motion frames through native GPU codecs ([4f6e7c1](https://github.com/jakepanlilio2000/DeskBolt/commit/4f6e7c1))

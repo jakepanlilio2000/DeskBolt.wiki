@@ -1,3 +1,6 @@
+In a Full Control session, **Match Viewer Window Size** temporarily changes the selected host display to a supported mode and restores it after the session. **Blank Remote Screen** and **Lock Remote Keyboard & Mouse** are separate controls. Enable each action in Host Settings before using it. Headless capture requires a compatible virtual display provider or an existing graphical session that supports a virtual screen.
+
+
 System audio is off by default. Enable **Allow System Audio Forwarding** in the host settings, then select **System Audio** in the Viewer toolbar. Set playback defaults under **Tools → Options → Audio & Chat**. Linux requires a compatible desktop audio service in the active session. On macOS 14.6 or later, grant system audio recording permission and select an output device without a microphone.
 
 Install the **Host** on the computer you want to reach and the **Viewer** on the device you will use to connect. Set a host password, then add the host's IP address or DNS name in the viewer. Allow inbound TCP port **4899** on the host firewall if you use the default port.
