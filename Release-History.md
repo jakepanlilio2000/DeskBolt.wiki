@@ -1,5 +1,13 @@
 ## Commits since [v0.1.1-beta1](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta1)
 
+- docs(readme): describe adaptive video and the quality HUD ([bc24441](https://github.com/jakepanlilio2000/DeskBolt/commit/bc24441))
+- feat(video): negotiate Android hardware codecs through the NDK ([ca89b5f](https://github.com/jakepanlilio2000/DeskBolt/commit/ca89b5f))
+- feat(video): route Linux motion frames through native GPU codecs ([4f6e7c1](https://github.com/jakepanlilio2000/DeskBolt/commit/4f6e7c1))
+- feat(video): use native H.264 and HEVC sessions on macOS ([bb36fa6](https://github.com/jakepanlilio2000/DeskBolt/commit/bb36fa6))
+- feat(video): use optional Windows hardware video transforms ([1c5ffe4](https://github.com/jakepanlilio2000/DeskBolt/commit/1c5ffe4))
+- feat(protocol): negotiate video codecs and preserve software fallback ([41758f6](https://github.com/jakepanlilio2000/DeskBolt/commit/41758f6))
+- feat(viewer): show live connection quality on the canvas ([05b8893](https://github.com/jakepanlilio2000/DeskBolt/commit/05b8893))
+- feat(video): adapt motion quality to frame and latency feedback ([2a0177a](https://github.com/jakepanlilio2000/DeskBolt/commit/2a0177a))
 - fix(packaging): declare audio prerequisites in the Arch recipe ([108fb94](https://github.com/jakepanlilio2000/DeskBolt/commit/108fb94))
 - feat(audio): forward host desktop playback to the viewer ([56f1122](https://github.com/jakepanlilio2000/DeskBolt/commit/56f1122))
 - docs(audio): explain host audio permissions and viewer controls ([13fa298](https://github.com/jakepanlilio2000/DeskBolt/commit/13fa298))
