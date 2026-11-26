@@ -1,5 +1,10 @@
 ## Commits since [v0.1.1-beta1](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta1)
 
+- fix(packaging): declare audio prerequisites in the Arch recipe ([108fb94](https://github.com/jakepanlilio2000/DeskBolt/commit/108fb94))
+- feat(audio): forward host desktop playback to the viewer ([56f1122](https://github.com/jakepanlilio2000/DeskBolt/commit/56f1122))
+- docs(audio): explain host audio permissions and viewer controls ([13fa298](https://github.com/jakepanlilio2000/DeskBolt/commit/13fa298))
+- build(audio): provision static codec builds across platforms ([bc51a1e](https://github.com/jakepanlilio2000/DeskBolt/commit/bc51a1e))
+- feat(voice): encode voice with static Opus and echo control ([111aea7](https://github.com/jakepanlilio2000/DeskBolt/commit/111aea7))
 - test(transfer): handle keepalives during manifest pagination \[skip ci\] ([9f9bc71](https://github.com/jakepanlilio2000/DeskBolt/commit/9f9bc71))
 - fix(sync): keep compare results tied to selected exclusions \[skip ci\] ([7675786](https://github.com/jakepanlilio2000/DeskBolt/commit/7675786))
 - docs(files): explain transfer resume and folder exclusions ([5af2971](https://github.com/jakepanlilio2000/DeskBolt/commit/5af2971))
