@@ -1,5 +1,14 @@
 ## Commits since [v0.1.1-beta1](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta1)
 
+- fix(comms): deliver each host popup through one route \[skip ci\] ([c01e770](https://github.com/jakepanlilio2000/DeskBolt/commit/c01e770))
+- fix(host): resolve Linux and macOS release lint findings \[skip ci\] ([eec583a](https://github.com/jakepanlilio2000/DeskBolt/commit/eec583a))
+- docs(readme): explain desktop and Android host setup \[skip ci\] ([3b98fe5](https://github.com/jakepanlilio2000/DeskBolt/commit/3b98fe5))
+- feat(host): integrate native Linux and macOS controls ([b562e6f](https://github.com/jakepanlilio2000/DeskBolt/commit/b562e6f))
+- feat(host): support per-user desktop host settings ([78bce2f](https://github.com/jakepanlilio2000/DeskBolt/commit/78bce2f))
+- feat(android): add interactive host gesture and clipboard controls ([8c052b7](https://github.com/jakepanlilio2000/DeskBolt/commit/8c052b7))
+- fix(ci): install the macOS assembler before verification ([3107760](https://github.com/jakepanlilio2000/DeskBolt/commit/3107760))
+- ci(release): gate publishing on desktop checks and APK signing ([bd18a82](https://github.com/jakepanlilio2000/DeskBolt/commit/bd18a82))
+- build(appimage): rasterize the DeskBolt icon in Rust ([366392b](https://github.com/jakepanlilio2000/DeskBolt/commit/366392b))
 - docs(readme): link to the public wiki \[skip ci\] ([0b193b0](https://github.com/jakepanlilio2000/DeskBolt/commit/0b193b0))
 - ci(wiki): sync public docs from the release and commit history ([48995d8](https://github.com/jakepanlilio2000/DeskBolt/commit/48995d8))
 
