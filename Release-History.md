@@ -1,5 +1,10 @@
 ## Commits since [v0.1.1-beta1](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta1)
 
+- fix(sync): keep compare results tied to selected exclusions \[skip ci\] ([7675786](https://github.com/jakepanlilio2000/DeskBolt/commit/7675786))
+- docs(files): explain transfer resume and folder exclusions ([5af2971](https://github.com/jakepanlilio2000/DeskBolt/commit/5af2971))
+- feat(transfer): resume verified upload and download checkpoints ([39875b5](https://github.com/jakepanlilio2000/DeskBolt/commit/39875b5))
+- feat(sync): page directory manifests with configurable exclusions ([ca52697](https://github.com/jakepanlilio2000/DeskBolt/commit/ca52697))
+- feat(transfer): compress eligible chunks on both endpoints ([1e84d8b](https://github.com/jakepanlilio2000/DeskBolt/commit/1e84d8b))
 - fix(comms): deliver each host popup through one route \[skip ci\] ([c01e770](https://github.com/jakepanlilio2000/DeskBolt/commit/c01e770))
 - fix(host): resolve Linux and macOS release lint findings \[skip ci\] ([eec583a](https://github.com/jakepanlilio2000/DeskBolt/commit/eec583a))
 - docs(readme): explain desktop and Android host setup \[skip ci\] ([3b98fe5](https://github.com/jakepanlilio2000/DeskBolt/commit/3b98fe5))

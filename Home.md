@@ -9,7 +9,7 @@ DeskBolt is a self-hosted remote desktop, file transfer, and system administrati
 
 - **Remote desktop.** Control a remote computer, view its screen, or open a file-only session. Switch monitors and synchronize the clipboard over a direct, encrypted connection.
 - **Terminal access.** Open an interactive host shell, connect to SSH and serial devices, reuse command snippets, and run a command on multiple saved hosts.
-- **Files and logs.** Browse and transfer files, synchronize directories, edit remote text files, and follow live logs. Transfers use SHA-256 verification.
+- **Files and logs.** Browse and transfer files, resume interrupted copies, compare directories with exclusion rules, edit remote text files, and follow live logs. Transfers use SHA-256 verification.
 - **Network and system administration.** Forward TCP ports, troubleshoot connectivity, and inspect remote systems, processes, and services.
 - **Session communications.** Exchange text messages, send desktop alerts, and talk over voice chat.
 - **Power and hardware control.** Restart or shut down an authorized host, send Wake-on-LAN, or use the BIOS console and network boot on compatible hardware.
