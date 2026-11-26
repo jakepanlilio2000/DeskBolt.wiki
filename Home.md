@@ -1,5 +1,15 @@
-DeskBolt is a self-hosted remote desktop, file transfer, and system administration suite for Windows, Linux, macOS, and Android.
+DeskBolt is a self-hosted remote desktop, file transfer, and system administration suite.
 
-- [Quick Start](https://github.com/jakepanlilio2000/DeskBolt#quick-start)
-- [Current release](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta1)
-- [Changelog](https://github.com/jakepanlilio2000/DeskBolt/blob/master/CHANGELOG.md)
+**Latest published version** [v0.1.1-beta1](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta1)  
+**Workspace version** `0.1.1-beta1`
+
+[Setup and controls](https://github.com/jakepanlilio2000/DeskBolt/wiki/Setup-and-Controls) · [Release history](https://github.com/jakepanlilio2000/DeskBolt/wiki/Release-History)
+
+## Core capabilities
+
+- **Remote desktop.** Control a remote computer, view its screen, or open a file-only session. Switch monitors and synchronize the clipboard over a direct, encrypted connection.
+- **Terminal access.** Open an interactive host shell, connect to SSH and serial devices, reuse command snippets, and run a command on multiple saved hosts.
+- **Files and logs.** Browse and transfer files, synchronize directories, edit remote text files, and follow live logs. Transfers use SHA-256 verification.
+- **Network and system administration.** Forward TCP ports, troubleshoot connectivity, and inspect remote systems, processes, and services.
+- **Session communications.** Exchange text messages, send desktop alerts, and talk over voice chat.
+- **Power and hardware control.** Restart or shut down an authorized host, send Wake-on-LAN, or use the BIOS console and network boot on compatible hardware.
