@@ -1,5 +1,12 @@
 ## Commits since [v0.1.1-beta1](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta1)
 
+- docs(readme): explain recording, replay and session collaboration ([8a48a85](https://github.com/jakepanlilio2000/DeskBolt/commit/8a48a85))
+- fix(recording): preserve audio across stream restarts ([7aba9aa](https://github.com/jakepanlilio2000/DeskBolt/commit/7aba9aa))
+- feat(session): share optional named operator cursors ([b8e3b26](https://github.com/jakepanlilio2000/DeskBolt/commit/b8e3b26))
+- feat(comms): draw temporary marks on the host desktop ([b963996](https://github.com/jakepanlilio2000/DeskBolt/commit/b963996))
+- feat(recording): export recordings as MP4 and WebM ([b74e170](https://github.com/jakepanlilio2000/DeskBolt/commit/b74e170))
+- feat(recording): capture and replay indexed local sessions ([a84cc8d](https://github.com/jakepanlilio2000/DeskBolt/commit/a84cc8d))
+- feat(session): show viewers and approve exclusive control handoff ([fdd12c8](https://github.com/jakepanlilio2000/DeskBolt/commit/fdd12c8))
 - docs(readme): explain monitor workspaces and host privacy controls ([27a5b97](https://github.com/jakepanlilio2000/DeskBolt/commit/27a5b97))
 - fix(workspace): preserve pointer routing and refresh dropped displays ([3a5e783](https://github.com/jakepanlilio2000/DeskBolt/commit/3a5e783))
 - feat(display): discover and capture headless desktop outputs ([6fe94e1](https://github.com/jakepanlilio2000/DeskBolt/commit/6fe94e1))
