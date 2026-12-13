@@ -1,5 +1,6 @@
 ## Commits since [v0.1.1-beta5](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta5)
 
+- feat(icons): render native application icons from the DeskBolt artwork ([95756b7](https://github.com/jakepanlilio2000/DeskBolt/commit/95756b7))
 - fix(viewer): keep sign-in controls visible in compact session windows ([4d5c688](https://github.com/jakepanlilio2000/DeskBolt/commit/4d5c688))
 - fix(host): allow interactive sign-in after the transport handshake ([49a6b4b](https://github.com/jakepanlilio2000/DeskBolt/commit/49a6b4b))
 
