@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source c1369ae](https://github.com/jakepanlilio2000/DeskBolt/tree/c1369ae6c307c694523ca1d0ed5f1e71b201c00f)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source 919d96e](https://github.com/jakepanlilio2000/DeskBolt/tree/919d96ec4084eb805abaebcc7da03fee5eb0a050)
 
 Choose a layout according to what needs to stay visible. A **tab** represents a session. A **pane** places another view beside it. A separate **window** can move to another local display.
 

@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source c1369ae](https://github.com/jakepanlilio2000/DeskBolt/tree/c1369ae6c307c694523ca1d0ed5f1e71b201c00f)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source 919d96e](https://github.com/jakepanlilio2000/DeskBolt/tree/919d96ec4084eb805abaebcc7da03fee5eb0a050)
 
 Use **Quick Connect** to check a new destination. Save a host when you need a recognizable name, a default mode or per-host preferences.
 
@@ -50,6 +50,6 @@ Leave the tab open after an accepted restart. DeskBolt waits between attempts an
 
 ## Recent changes
 
+- **In development** · fix(viewer): accept pasted host and port in connection forms ([6f75442](https://github.com/jakepanlilio2000/DeskBolt/commit/6f75442))
 - feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
 - feat(viewer): expose window, scale and quality actions in quick search ([6d74dfa](https://github.com/jakepanlilio2000/DeskBolt/commit/6d74dfa))
-- feat(viewer): detach desktop tabs into independent windows ([cb85afe](https://github.com/jakepanlilio2000/DeskBolt/commit/cb85afe))

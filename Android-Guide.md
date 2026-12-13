@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source c1369ae](https://github.com/jakepanlilio2000/DeskBolt/tree/c1369ae6c307c694523ca1d0ed5f1e71b201c00f)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source 919d96e](https://github.com/jakepanlilio2000/DeskBolt/tree/919d96ec4084eb805abaebcc7da03fee5eb0a050)
 
 Download [`DeskBolt-v0.1.1-beta10-android.apk`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta10/DeskBolt-v0.1.1-beta10-android.apk) from [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10).
 
@@ -55,14 +55,47 @@ Use **Ctrl**, **Alt**, **Win**, **Tab**, **Esc** or **F1–F12** for keys missin
 
 ## Share this device
 
-Open **DeskBolt Host**, set a password and choose **Start Sharing**. Confirm the screen-capture prompt. For remote control, the device owner must enable DeskBolt in **Accessibility Settings**.
+1. Open **DeskBolt Host** on the device you want to share. The other launcher opens the viewer.
+2. Choose a connection below. Use **Refresh network details** after changing networks. The address at the top is for the viewer. **Copy address** copies only the address and port.
+3. Start with **Allow remote control** off. Set a strong session password, tap **Start Sharing** and approve screen capture in the system dialog. Wait for **Listening**. Keep the password private.
+4. On the PC, use **Quick Connect** and paste the viewer address. With an older viewer, enter the host and port separately. Choose **View Only**, compare the entire SHA-256 fingerprint to the one displayed on the device, and use the session password. A matching ping alone cannot verify the host.
+5. Check the number of connected viewers on Android. Choose **Stop Sharing** on the host or in its notification to disconnect everyone. Stop sharing before changing settings.
 
-A permitted viewer can use **Device** navigation, drag, long-press and type in supported fields. Some apps restrict capture or input. Bring DeskBolt to the foreground when testing clipboard changes. Stop sharing from the host screen or notification and check that the viewer disconnects.
+### Phone or tablet on the same network
+
+Turn off **USB or emulator only**. The host listens on the private IPv4 address of its active wireless or wired network. For example, if **Viewer address** reads `192.168.1.42:4899`, use host `192.168.1.42` and TCP port `4899`. A guest network may isolate clients. If the address changes, stop sharing and restart with the new address.
+
+### Emulator or USB connection
+
+The guest address (often `10.0.2.15`) may be reachable only inside the emulator. Use **USB or emulator only** to listen on the device's loopback address. On the PC, use the [Android debugging bridge](https://developer.android.com/tools/adb) with an authorized device. For the example ports below, select Android port `4899` and PC port `14899`. The PC port setting describes your mapping. Changing it on Android cannot create a forward on your PC.
+
+```text
+adb devices
+adb -s DEVICE_SERIAL forward --no-rebind tcp:14899 tcp:4899
+adb -s DEVICE_SERIAL forward --list
+```
+
+Replace `DEVICE_SERIAL` with the intended device listed as authorized. Use `127.0.0.1:14899` in the viewer on **that PC**. If the port is in use, check the mapping or choose a different unused PC port on both sides. Recheck after reconnecting the device. Remove just this forward with `adb -s DEVICE_SERIAL forward --remove tcp:14899` when finished.
+
+### Settings
+
+| Setting | Effect |
+| --- | --- |
+| Android listening port | TCP port on the device, 1024–65535. The default is 4899. |
+| Only allow viewer IP | On a private network, limit access to one viewer IPv4 address. Leave blank to keep the existing network policy. Password authentication still applies. |
+| Allow remote control | Enable DeskBolt in **Accessibility Settings** first. Then choose **Full Control** in the viewer. Leave off for viewing without input. |
+| One controller at a time | Limit input to one controller while other viewers watch. |
+| Share text and HTML clipboard | Optional with control. Bring DeskBolt to the foreground when testing local clipboard changes. Copied text may be sensitive. |
+| Maximum frame rate | Choose 15, 30, 45 or 60 fps. Lower values can reduce load and bandwidth. |
+| Save settings | Save preferences without starting a session. Starting a session also saves these settings. |
+| Restore defaults | Reset the connection and access preferences. The device certificate stays the same. |
+
+Connection preferences are kept on the device. Enter a fresh password for each sharing session. A permitted controller can use **Device** navigation, drag, long-press and type in supported fields. Some apps restrict capture or input.
 
 **Related** · [First connection](https://github.com/jakepanlilio2000/DeskBolt/wiki/First-Connection) · [Desktop workspace](https://github.com/jakepanlilio2000/DeskBolt/wiki/Desktop-Workspace)
 
 ## Recent changes
 
+- **In development** · docs(android): explain private network and emulator connections ([919d96e](https://github.com/jakepanlilio2000/DeskBolt/commit/919d96e))
 - **In development** · feat(android): show connection details and configure attended sharing ([c1369ae](https://github.com/jakepanlilio2000/DeskBolt/commit/c1369ae))
-- feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
-- fix(viewer): separate two-finger taps from scrolling per session ([2695ac2](https://github.com/jakepanlilio2000/DeskBolt/commit/2695ac2))
+- **In development** · fix(viewer): accept pasted host and port in connection forms ([6f75442](https://github.com/jakepanlilio2000/DeskBolt/commit/6f75442))
