@@ -1,6 +1,6 @@
 ## Commits since [v0.1.1-beta6](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta6)
 
-The current source is covered by the latest release.
+- fix(installer): keep the DeskBolt icon when the setup theme loads ([9a7e9c1](https://github.com/jakepanlilio2000/DeskBolt/commit/9a7e9c1))
 
 Each release lists the project commits included since the previous release.
 
