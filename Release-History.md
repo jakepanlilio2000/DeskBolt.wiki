@@ -1,17 +1,24 @@
-## Commits since [v0.1.1-beta7](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta7)
+## Commits since [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9)
 
-- fix(android): include the sensor stream dependency on mobile ([78ec2ab](https://github.com/jakepanlilio2000/DeskBolt/commit/78ec2ab))
-- docs: describe hardware readings, workspace controls and setup bundles ([83ca514](https://github.com/jakepanlilio2000/DeskBolt/commit/83ca514))
-- ci(release): ship and audit the package builder on desktop platforms ([5c94564](https://github.com/jakepanlilio2000/DeskBolt/commit/5c94564))
-- feat(packaging): build branded ZIP and tar bundles for local review ([2ffe372](https://github.com/jakepanlilio2000/DeskBolt/commit/2ffe372))
-- fix(viewer): separate two-finger taps from scrolling per session ([2695ac2](https://github.com/jakepanlilio2000/DeskBolt/commit/2695ac2))
-- feat(viewer): expose window, scale and quality actions in quick search ([6d74dfa](https://github.com/jakepanlilio2000/DeskBolt/commit/6d74dfa))
-- feat(viewer): detach terminal and file panes into native windows ([f9614aa](https://github.com/jakepanlilio2000/DeskBolt/commit/f9614aa))
-- feat(editor): align inserted and deleted lines in upload review ([0ed0e3f](https://github.com/jakepanlilio2000/DeskBolt/commit/0ed0e3f))
-- fix(viewer): keep waiting for wake when input is released ([673a482](https://github.com/jakepanlilio2000/DeskBolt/commit/673a482))
-- feat(viewer): show health across linked systems and modern sensors ([d04133f](https://github.com/jakepanlilio2000/DeskBolt/commit/d04133f))
+The current source is covered by the latest release.
 
 Each release lists the project commits included since the previous release.
+
+## 0.1.1-beta9
+
+- fix(android): include the sensor stream dependency on mobile (`78ec2ab`)
+
+## 0.1.1-beta8
+
+- docs: describe hardware readings, workspace controls and setup bundles (`83ca514`)
+- ci(release): ship and audit the package builder on desktop platforms (`5c94564`)
+- feat(packaging): build branded ZIP and tar bundles for local review (`2ffe372`)
+- fix(viewer): separate two-finger taps from scrolling per session (`2695ac2`)
+- feat(viewer): expose window, scale and quality actions in quick search (`6d74dfa`)
+- feat(viewer): detach terminal and file panes into native windows (`f9614aa`)
+- feat(editor): align inserted and deleted lines in upload review (`0ed0e3f`)
+- fix(viewer): keep waiting for wake when input is released (`673a482`)
+- feat(viewer): show health across linked systems and modern sensors (`d04133f`)
 
 ## 0.1.1-beta7
 
