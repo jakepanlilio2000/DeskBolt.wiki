@@ -1,5 +1,6 @@
 ## Commits since [v0.1.1-beta1](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta1)
 
+- fix(ci): release desktop packages without Android signing secrets ([625cd4b](https://github.com/jakepanlilio2000/DeskBolt/commit/625cd4b))
 - docs(admin): explain Fleet Wall and command-line checks ([6d1e0d1](https://github.com/jakepanlilio2000/DeskBolt/commit/6d1e0d1))
 - feat(cli): support named host sign-in with a one-time code ([50aeec4](https://github.com/jakepanlilio2000/DeskBolt/commit/50aeec4))
 - feat(cli): mirror changed files to a pinned file-only session ([f5ceee2](https://github.com/jakepanlilio2000/DeskBolt/commit/f5ceee2))
