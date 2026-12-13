@@ -1,5 +1,6 @@
 ## Commits since [v0.1.1-beta2](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta2)
 
+- feat(android): add trackpad gestures and floating session keys ([9215a65](https://github.com/jakepanlilio2000/DeskBolt/commit/9215a65))
 - feat(viewer): detach desktop tabs into independent windows ([cb85afe](https://github.com/jakepanlilio2000/DeskBolt/commit/cb85afe))
 - feat(viewer): dock a terminal, live log or second desktop beside a session ([ce343f3](https://github.com/jakepanlilio2000/DeskBolt/commit/ce343f3))
 - fix(viewer): use a unique identifier for the action palette ([6956a0b](https://github.com/jakepanlilio2000/DeskBolt/commit/6956a0b))
