@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
 
 Use a local `.dbrec` file to review a session in the viewer. Use MP4 or WebM when a recipient needs a standard video of one display. Keep the original recording until you have checked the export.
 
@@ -40,6 +40,6 @@ The export contains the selected display with mixed audio. Inspect a few seconds
 
 ## Recent changes
 
-- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
 - fix(recording): preserve audio across stream restarts ([7aba9aa](https://github.com/jakepanlilio2000/DeskBolt/commit/7aba9aa))
 - feat(recording): export recordings as MP4 and WebM ([b74e170](https://github.com/jakepanlilio2000/DeskBolt/commit/b74e170))

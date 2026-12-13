@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
 
 **Auto-Wake on Connect** asks a sleeping desktop to wake before a direct connection. **Hardware Health** reads a separate management controller. A desktop can be offline while its controller is still reachable.
 
@@ -47,6 +47,6 @@ The panel reads up to eight systems, four distinct linked chassis and 96 individ
 
 ## Recent changes
 
-- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
 - feat(viewer): show health across linked systems and modern sensors ([d04133f](https://github.com/jakepanlilio2000/DeskBolt/commit/d04133f))
 - feat(viewer): show chassis sensor readings in hardware health ([10da498](https://github.com/jakepanlilio2000/DeskBolt/commit/10da498))

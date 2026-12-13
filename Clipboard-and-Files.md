@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
 
 Use the clipboard for small items, **File Transfer** for actual files, and **Compare & Sync** for groups of files. Confirm which host and directory are active before sending anything.
 
@@ -63,6 +63,6 @@ For a changing log, choose **Tail Live Log** and enable **Follow**. Use [a split
 
 ## Recent changes
 
-- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
 - feat(editor): align inserted and deleted lines in upload review ([0ed0e3f](https://github.com/jakepanlilio2000/DeskBolt/commit/0ed0e3f))
 - feat(editor): review remote text changes before saving ([dae42a0](https://github.com/jakepanlilio2000/DeskBolt/commit/dae42a0))

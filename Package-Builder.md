@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
 
 Build a branded archive for a device owner to review locally. An archive contains a logo, proposed settings, a setup page and checksums. You can also include an original desktop release package. The builder leaves that package unchanged.
 
@@ -10,7 +10,7 @@ Build a branded archive for a device owner to review locally. An archive contain
 | Linux x86-64 tarball | `deskbolt-pkg-builder` in the extracted directory |
 | Universal macOS disk image | `bin/deskbolt-pkg-builder` |
 
-Use [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) or a release containing the builder. Check `--help` if you are unsure which utility you have.
+Use [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) or a release containing the builder. Check `--help` if you are unsure which utility you have.
 
 ## 1. Prepare a small settings template
 
@@ -80,6 +80,6 @@ The logo appears on the setup page. It does not replace the application icon. Re
 
 ## Recent changes
 
-- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
 - feat(packaging): build branded ZIP and tar bundles for local review ([2ffe372](https://github.com/jakepanlilio2000/DeskBolt/commit/2ffe372))
 - fix(installer): keep the DeskBolt icon when the setup theme loads ([9a7e9c1](https://github.com/jakepanlilio2000/DeskBolt/commit/9a7e9c1))

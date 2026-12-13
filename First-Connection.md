@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
 
 **Goal** · Confirm that you can see the right computer, sign in and disconnect cleanly. Have someone at the host for the first connection.
 
@@ -41,6 +41,6 @@ Choose **Disconnect Active** or close the session tab. Check the viewer count on
 
 ## Recent changes
 
-- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
 - fix(viewer): keep waiting for wake when input is released ([673a482](https://github.com/jakepanlilio2000/DeskBolt/commit/673a482))
 - feat(host): open a Windows dashboard and minimize to the notification area ([ab222fa](https://github.com/jakepanlilio2000/DeskBolt/commit/ab222fa))

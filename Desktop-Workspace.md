@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
 
 Choose a layout according to what needs to stay visible. A **tab** represents a session. A **pane** places another view beside it. A separate **window** can move to another local display.
 
@@ -53,6 +53,6 @@ The codec badge shows the active path. A software or tile path can be normal whe
 
 ## Recent changes
 
-- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
 - fix(viewer): separate two-finger taps from scrolling per session ([2695ac2](https://github.com/jakepanlilio2000/DeskBolt/commit/2695ac2))
 - feat(viewer): detach terminal and file panes into native windows ([f9614aa](https://github.com/jakepanlilio2000/DeskBolt/commit/f9614aa))

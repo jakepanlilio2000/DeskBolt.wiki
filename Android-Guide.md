@@ -1,6 +1,6 @@
-**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
 
-Download [`DeskBolt-v0.1.1-beta9-android.apk`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta9/DeskBolt-v0.1.1-beta9-android.apk) from [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9).
+Download [`DeskBolt-v0.1.1-beta10-android.apk`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta10/DeskBolt-v0.1.1-beta10-android.apk) from [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10).
 
 The Android app includes the viewer and host. It supports Android 8.0 or newer and includes `arm64-v8a` and `x86_64` libraries. Check the guest architecture when using an emulator. The desktop CPU alone does not identify the guest.
 
@@ -18,10 +18,10 @@ The Android app includes the viewer and host. It supports Android 8.0 or newer a
 | Signing certificate SHA-256 | The identity signing the app. This matters for updates. |
 | Host certificate SHA-256 | The computer you connect to. This is separate from app signing. |
 
-The **v0.1.1-beta9 APK file** SHA-256 is
+The **v0.1.1-beta10 APK file** SHA-256 is
 
 ```text
-e925706ad7a5e7adecd9e108c4f4ebb00c9f72242f471f790f38afc21dc46258
+aea6f72add93f631af01f41d5cfdb349cd62937255558703970bb13fc5fa2a49
 ```
 
 For comparison, the **historical v0.1.1-beta7 and v0.1.1-beta9** packages shared this signing certificate SHA-256. Verify the signer of a new build separately.
@@ -63,6 +63,6 @@ A permitted viewer can use **Device** navigation, drag, long-press and type in s
 
 ## Recent changes
 
-- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
 - fix(viewer): separate two-finger taps from scrolling per session ([2695ac2](https://github.com/jakepanlilio2000/DeskBolt/commit/2695ac2))
 - feat(packaging): install desktop and mobile launcher icons ([f79870c](https://github.com/jakepanlilio2000/DeskBolt/commit/f79870c))

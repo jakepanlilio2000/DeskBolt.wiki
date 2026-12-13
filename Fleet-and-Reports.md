@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
 
 Use **Fleet Wall** to see which saved desktops are reachable. Use the command-line client to inspect a verified host or turn previously collected observations into reports.
 
@@ -16,7 +16,7 @@ A dash represents unavailable or stale data. It does not mean zero usage. If a c
 
 ## Choose a command
 
-The client can be built from the [source tree](https://github.com/jakepanlilio2000/DeskBolt/tree/v0.1.1-beta9) with `cargo build --release -p deskbolt-cli --locked`. The desktop archive's `deskbolt-pkg-builder` has a different purpose.
+The client can be built from the [source tree](https://github.com/jakepanlilio2000/DeskBolt/tree/v0.1.1-beta10) with `cargo build --release -p deskbolt-cli --locked`. The desktop archive's `deskbolt-pkg-builder` has a different purpose.
 
 | Command | What it does | Requires a saved host? |
 | --- | --- | --- |
@@ -88,6 +88,6 @@ Keep step IDs unique and the results in plan order. A `RunCommand` matches `expe
 
 ## Recent changes
 
-- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
 - feat(desktop): embed icons in windows executables, setup and application windows ([b380dc5](https://github.com/jakepanlilio2000/DeskBolt/commit/b380dc5))
 - feat(cli): support named host sign-in with a one-time code ([50aeec4](https://github.com/jakepanlilio2000/DeskBolt/commit/50aeec4))
