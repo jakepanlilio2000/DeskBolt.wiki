@@ -1,13 +1,17 @@
-## Commits since [v0.1.1-beta4](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta4)
+## Commits since [v0.1.1-beta5](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta5)
 
-- docs: explain signed Android upgrades and desktop bundle checks ([58535f3](https://github.com/jakepanlilio2000/DeskBolt/commit/58535f3))
-- fix(android): release held keys when leaving remote control ([6546293](https://github.com/jakepanlilio2000/DeskBolt/commit/6546293))
-- feat(packaging): bundle verified desktop releases with reviewed settings ([8bab13f](https://github.com/jakepanlilio2000/DeskBolt/commit/8bab13f))
-- feat(viewer): show chassis sensor readings in hardware health ([10da498](https://github.com/jakepanlilio2000/DeskBolt/commit/10da498))
-- feat(viewer): dock live file browsers and open shell sessions ([967276c](https://github.com/jakepanlilio2000/DeskBolt/commit/967276c))
-- fix(ci): verify the Android signer and increment APK version codes ([104cf54](https://github.com/jakepanlilio2000/DeskBolt/commit/104cf54))
+The current source is covered by the latest release.
 
 Each release lists the project commits included since the previous release.
+
+## 0.1.1-beta5
+
+- docs: explain signed Android upgrades and desktop bundle checks (`58535f3`)
+- fix(android): release held keys when leaving remote control (`6546293`)
+- feat(packaging): bundle verified desktop releases with reviewed settings (`8bab13f`)
+- feat(viewer): show chassis sensor readings in hardware health (`10da498`)
+- feat(viewer): dock live file browsers and open shell sessions (`967276c`)
+- fix(ci): verify the Android signer and increment APK version codes (`104cf54`)
 
 ## 0.1.1-beta4
 
