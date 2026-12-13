@@ -66,14 +66,14 @@ For a direct invitation, first obtain the host fingerprint from its foreground c
 
 In **Properties**, enable **Auto-Wake on Connect** for a saved desktop with a MAC address. Set the broadcast address and wait time for its local network. A direct connection tries the configured desktop port first. If the host is offline, the viewer sends one wake packet and retries until the deadline. Certificate checks and sign-in still apply.
 
-For a separate hardware controller, choose **Redfish REST** in the hardware settings. Enable hardware access, enter the management address, TLS port and the controller’s independently verified SHA-256 certificate fingerprint. Choose **Hardware Health** from the connection menu to read the first system’s health and power state. When available, the same window lists chassis temperatures, fan speeds and voltages. The viewer keeps this fingerprint separate from the desktop certificate.
+For a separate hardware controller, choose **Redfish REST** in the hardware settings. Enable hardware access, enter the management address, TLS port and the controller’s independently verified SHA-256 certificate fingerprint. Choose **Hardware Health** from the connection menu to check up to eight systems and four linked chassis. Depending on the controller, you can see temperatures, fan speeds, voltages, current and power readings. The viewer checks up to 96 individual sensors per chassis in addition to the thermal and power summaries. The viewer keeps this fingerprint separate from the desktop certificate.
 
 ### Workspace shortcuts
 
-- **Ctrl+K** finds saved hosts, tags in notes, snippets, tunnel presets and session actions. Use the arrow keys and Enter to choose. Snippets are copied for review.
+- **Ctrl+K** finds saved hosts, tags in notes, snippets, tunnel presets and session actions. Use the arrow keys and Enter to choose. Snippets are copied for review. Search for **Quality HUD**, **Fit Window**, **1:1 Pixel**, **Stretch** or **Open in window** to adjust a session from the keyboard.
 - In **Layout**, select **Side by side** or **Top and bottom**, then choose **Terminal**, **Live log**, **File Transfer** or another desktop. Open SSH and SFTP sessions also appear under **Second pane**. Click the terminal to focus it. Choose **Switch to** to work on the other desktop.
-- Drag a tab away from the tab strip to open a separate window. Choose **Return to tabs** or close that window to rejoin the group.
-- In **Quick Edit**, use **Find** and **Replace** to edit UTF-8 text. **Ctrl+S** compares original and edited lines. Choose **Confirm upload** to save. Incomplete files stay read-only.
+- Drag a tab away from the tab strip to open a separate window. Choose **Return to tabs** or close that window to rejoin the group. On desktop, click or drag **Open in window** in an SSH or SFTP pane to move it to another screen. Closing the separate window returns the pane to the workspace. **Disconnect** ends that session.
+- In **Quick Edit**, use **Find** and **Replace** to edit UTF-8 text. Use **Previous** and **Next** to navigate matches. **Ctrl+S** aligns unchanged lines across both columns so you can spot additions and deletions. Hover over shortened lines to read them in full. Choose **Confirm upload** to save. Incomplete files stay read-only.
 
 ### Desktop session controls
 

@@ -1,5 +1,6 @@
 ## Commits since [v0.1.1-beta7](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta7)
 
+- docs: describe hardware readings, workspace controls and setup bundles ([83ca514](https://github.com/jakepanlilio2000/DeskBolt/commit/83ca514))
 - ci(release): ship and audit the package builder on desktop platforms ([5c94564](https://github.com/jakepanlilio2000/DeskBolt/commit/5c94564))
 - feat(packaging): build branded ZIP and tar bundles for local review ([2ffe372](https://github.com/jakepanlilio2000/DeskBolt/commit/2ffe372))
 - fix(viewer): separate two-finger taps from scrolling per session ([2695ac2](https://github.com/jakepanlilio2000/DeskBolt/commit/2695ac2))
