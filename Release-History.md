@@ -1,6 +1,6 @@
 ## Commits since [v0.1.1-beta5](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta5)
 
-The current source is covered by the latest release.
+- fix(host): allow interactive sign-in after the transport handshake ([49a6b4b](https://github.com/jakepanlilio2000/DeskBolt/commit/49a6b4b))
 
 Each release lists the project commits included since the previous release.
 
