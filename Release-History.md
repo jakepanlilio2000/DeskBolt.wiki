@@ -1,5 +1,6 @@
 ## Commits since [v0.1.1-beta2](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta2)
 
+- fix(android): keep the address book usable on portrait screens ([707b123](https://github.com/jakepanlilio2000/DeskBolt/commit/707b123))
 - fix(android): render the viewer on the activity EGL surface ([910fdc9](https://github.com/jakepanlilio2000/DeskBolt/commit/910fdc9))
 - docs(viewer): explain workspace, wake, editing and mobile controls ([285d3ed](https://github.com/jakepanlilio2000/DeskBolt/commit/285d3ed))
 - feat(packaging): bundle a logo and reviewed host settings for manual installation ([c2fb873](https://github.com/jakepanlilio2000/DeskBolt/commit/c2fb873))
