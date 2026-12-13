@@ -1,5 +1,7 @@
 ## Commits since [v0.1.1-beta2](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta2)
 
+- fix(viewer): use a unique identifier for the action palette ([6956a0b](https://github.com/jakepanlilio2000/DeskBolt/commit/6956a0b))
+- fix(viewer): simplify hardware fingerprint validation ([f8fe21a](https://github.com/jakepanlilio2000/DeskBolt/commit/f8fe21a))
 - feat(viewer): find saved connections and actions with Ctrl+K ([4b51062](https://github.com/jakepanlilio2000/DeskBolt/commit/4b51062))
 - feat(editor): review remote text changes before saving ([dae42a0](https://github.com/jakepanlilio2000/DeskBolt/commit/dae42a0))
 - feat(viewer): read hardware health over pinned Redfish TLS ([6f239ce](https://github.com/jakepanlilio2000/DeskBolt/commit/6f239ce))
