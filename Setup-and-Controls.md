@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source a713612](https://github.com/jakepanlilio2000/DeskBolt/tree/a713612a48809b32a1353ee8e0fb4aa0707cc213)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source c1369ae](https://github.com/jakepanlilio2000/DeskBolt/tree/c1369ae6c307c694523ca1d0ed5f1e71b201c00f)
 
 In a Full Control session, **Match Viewer Window Size** temporarily changes the selected host display to a supported mode and restores it after the session. **Blank Remote Screen** and **Lock Remote Keyboard & Mouse** are separate controls. Enable each action in Host Settings before using it. Headless capture requires a compatible virtual display provider or an existing graphical session that supports a virtual screen.
 

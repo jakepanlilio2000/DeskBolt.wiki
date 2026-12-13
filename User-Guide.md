@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source a713612](https://github.com/jakepanlilio2000/DeskBolt/tree/a713612a48809b32a1353ee8e0fb4aa0707cc213)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source c1369ae](https://github.com/jakepanlilio2000/DeskBolt/tree/c1369ae6c307c694523ca1d0ed5f1e71b201c00f)
 
 **New to DeskBolt?** Start with [First connection](https://github.com/jakepanlilio2000/DeskBolt/wiki/First-Connection). It walks through a small local test, certificate verification and a clean disconnect. If you already have a session open, choose the task below.
 
@@ -46,6 +46,6 @@ The version link on each page points to published downloads. Recent changes mark
 
 ## Recent changes
 
+- **In development** · feat(android): show connection details and configure attended sharing ([c1369ae](https://github.com/jakepanlilio2000/DeskBolt/commit/c1369ae))
 - **In development** · fix(viewer): accept pasted host and port in connection forms ([6f75442](https://github.com/jakepanlilio2000/DeskBolt/commit/6f75442))
 - feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
-- fix(android): include the sensor stream dependency on mobile ([78ec2ab](https://github.com/jakepanlilio2000/DeskBolt/commit/78ec2ab))
