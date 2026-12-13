@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source 6f75442](https://github.com/jakepanlilio2000/DeskBolt/tree/6f75442959e875639fcc1fee9ef89600b0b95a55)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source a713612](https://github.com/jakepanlilio2000/DeskBolt/tree/a713612a48809b32a1353ee8e0fb4aa0707cc213)
 
 **New to DeskBolt?** Start with [First connection](https://github.com/jakepanlilio2000/DeskBolt/wiki/First-Connection). It walks through a small local test, certificate verification and a clean disconnect. If you already have a session open, choose the task below.
 

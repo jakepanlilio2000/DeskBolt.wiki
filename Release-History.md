@@ -1,7 +1,8 @@
-**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source 6f75442](https://github.com/jakepanlilio2000/DeskBolt/tree/6f75442959e875639fcc1fee9ef89600b0b95a55)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source a713612](https://github.com/jakepanlilio2000/DeskBolt/tree/a713612a48809b32a1353ee8e0fb4aa0707cc213)
 
 ## Commits since [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10)
 
+- chore(repo): keep workspace tooling and planning notes local ([a713612](https://github.com/jakepanlilio2000/DeskBolt/commit/a713612))
 - fix(viewer): accept pasted host and port in connection forms ([6f75442](https://github.com/jakepanlilio2000/DeskBolt/commit/6f75442))
 
 Each release lists the project commits included since the previous release.

@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source 6f75442](https://github.com/jakepanlilio2000/DeskBolt/tree/6f75442959e875639fcc1fee9ef89600b0b95a55)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source a713612](https://github.com/jakepanlilio2000/DeskBolt/tree/a713612a48809b32a1353ee8e0fb4aa0707cc213)
 
 **Auto-Wake on Connect** asks a sleeping desktop to wake before a direct connection. **Hardware Health** reads a separate management controller. A desktop can be offline while its controller is still reachable.
 

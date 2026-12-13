@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source 6f75442](https://github.com/jakepanlilio2000/DeskBolt/tree/6f75442959e875639fcc1fee9ef89600b0b95a55)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source a713612](https://github.com/jakepanlilio2000/DeskBolt/tree/a713612a48809b32a1353ee8e0fb4aa0707cc213)
 
 Choose a version from [Releases](https://github.com/jakepanlilio2000/DeskBolt/releases). Get the installer and checksum list from that same release. These examples use [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10).
 
@@ -76,6 +76,6 @@ If the values differ, stop. Check for a partial download, renamed file or mismat
 
 ## Recent changes
 
+- **In development** · chore(repo): keep workspace tooling and planning notes local ([a713612](https://github.com/jakepanlilio2000/DeskBolt/commit/a713612))
 - feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
 - ci(release): ship and audit the package builder on desktop platforms ([5c94564](https://github.com/jakepanlilio2000/DeskBolt/commit/5c94564))
-- fix(installer): keep the DeskBolt icon when the setup theme loads ([9a7e9c1](https://github.com/jakepanlilio2000/DeskBolt/commit/9a7e9c1))

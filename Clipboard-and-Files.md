@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source 6f75442](https://github.com/jakepanlilio2000/DeskBolt/tree/6f75442959e875639fcc1fee9ef89600b0b95a55)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source a713612](https://github.com/jakepanlilio2000/DeskBolt/tree/a713612a48809b32a1353ee8e0fb4aa0707cc213)
 
 Use the clipboard for small items, **File Transfer** for actual files, and **Compare & Sync** for groups of files. Confirm which host and directory are active before sending anything.
 
