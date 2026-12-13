@@ -1,5 +1,7 @@
 ## Commits since [v0.1.1-beta7](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta7)
 
+- feat(viewer): expose window, scale and quality actions in quick search ([6d74dfa](https://github.com/jakepanlilio2000/DeskBolt/commit/6d74dfa))
+- feat(viewer): detach terminal and file panes into native windows ([f9614aa](https://github.com/jakepanlilio2000/DeskBolt/commit/f9614aa))
 - feat(editor): align inserted and deleted lines in upload review ([0ed0e3f](https://github.com/jakepanlilio2000/DeskBolt/commit/0ed0e3f))
 - fix(viewer): keep waiting for wake when input is released ([673a482](https://github.com/jakepanlilio2000/DeskBolt/commit/673a482))
 - feat(viewer): show health across linked systems and modern sensors ([d04133f](https://github.com/jakepanlilio2000/DeskBolt/commit/d04133f))
