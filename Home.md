@@ -1,7 +1,7 @@
 DeskBolt is a self-hosted remote desktop, file transfer, and system administration suite.
 
-**Latest published version** [v0.1.1-beta2](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta2)  
-**Workspace version** `0.1.1-beta3`
+**Latest published version** [v0.1.1-beta3](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta3)  
+**Workspace version** `0.1.1-beta4`
 
 [Setup and controls](https://github.com/jakepanlilio2000/DeskBolt/wiki/Setup-and-Controls) · [Release history](https://github.com/jakepanlilio2000/DeskBolt/wiki/Release-History)
 
