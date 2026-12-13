@@ -1,5 +1,7 @@
 ## Commits since [v0.1.1-beta2](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta2)
 
+- docs(viewer): explain workspace, wake, editing and mobile controls ([285d3ed](https://github.com/jakepanlilio2000/DeskBolt/commit/285d3ed))
+- feat(packaging): bundle a logo and reviewed host settings for manual installation ([c2fb873](https://github.com/jakepanlilio2000/DeskBolt/commit/c2fb873))
 - fix(viewer): keep file sign-in and mobile session dialogs reachable ([732f166](https://github.com/jakepanlilio2000/DeskBolt/commit/732f166))
 - feat(android): add trackpad gestures and floating session keys ([9215a65](https://github.com/jakepanlilio2000/DeskBolt/commit/9215a65))
 - feat(viewer): detach desktop tabs into independent windows ([cb85afe](https://github.com/jakepanlilio2000/DeskBolt/commit/cb85afe))

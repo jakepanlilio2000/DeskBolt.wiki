@@ -62,6 +62,19 @@ For a self-hosted relay, set the same random `DESKBOLT_RELAY_KEY` of at least 32
 
 For a direct invitation, first obtain the host fingerprint from its foreground console. In **Quick Support** enter `viewer://<local-IP>`, the port, code and fingerprint. Start the viewer connection first. Run `deskbolt-server --call-home viewer://<viewer-IP>:4900 --session-code <code>` on the host, using the same port. The viewer accepts one connection on that interface for up to 90 seconds. This route requires an inbound connection to the viewer and no relay key.
 
+### Saved-host wake and hardware health
+
+In **Properties**, enable **Auto-Wake on Connect** for a saved desktop with a MAC address. Set the broadcast address and wait time for its local network. A direct connection tries the configured desktop port first. If the host is offline, the viewer sends one wake packet and retries until the deadline. Certificate checks and sign-in still apply.
+
+For a separate hardware controller, choose **Redfish REST** in the hardware settings. Enable hardware access, enter the management address, TLS port and the controller’s independently verified SHA-256 certificate fingerprint. Choose **Hardware Health** from the connection menu to read the first system’s health and power state. The viewer keeps this fingerprint separate from the desktop certificate.
+
+### Workspace shortcuts
+
+- **Ctrl+K** finds saved hosts, tags in notes, snippets, tunnel presets and session actions. Use the arrow keys and Enter to choose. Snippets are copied for review.
+- In **Layout**, select **Side by side** or **Top and bottom**, then choose a terminal, live log or second desktop. Click the terminal to focus it. Choose **Switch to** to work on the other desktop.
+- Drag a tab away from the tab strip to open a separate window. Choose **Return to tabs** or close that window to rejoin the group.
+- In **Quick Edit**, use **Find** and **Replace** to edit UTF-8 text. **Ctrl+S** compares original and edited lines. Choose **Confirm upload** to save. Incomplete files stay read-only.
+
 ### Desktop session controls
 
 - Select **Record Session**, choose a local .dbrec file, then select **Start Recording**. **Stop Recording** saves the indexed video and any active voice or system audio. Open the file in **Tools → Session Replay Player** to scrub the timeline, choose a display, change speed from ½× to 4×, or export that display with mixed audio as MP4 or WebM. Replay needs a compatible decoder for the video stored in the recording.
@@ -124,7 +137,7 @@ For the menu bar host, run `/usr/local/bin/deskbolt-server --set-password` and `
 
 ### Android
 
-Install the APK on a device with Android 8.0 or later, then open the viewer and add a host. Tap or drag with one finger to operate the pointer. Use a two-finger tap to right-click and a two-finger drag to scroll. The session toolbar has a virtual keyboard for full-control connections.
+When an APK is available for your release, install it on a device with Android 8.0 or later, then open the viewer and add a host. Tap or drag with one finger to operate the pointer. Use a two-finger tap to right-click and a two-finger drag to scroll. In full control, switch between **Direct Touch** and **Virtual Trackpad**. In trackpad mode, slide to move, tap to click or tap twice and drag on the second touch. The floating bar has modifier and function keys. The toolbar also opens the virtual keyboard.
 
 To share an Android device, open **DeskBolt Host**, enter a host password, and select **Start Sharing**. Confirm screen capture in the system dialog. For remote control, enable DeskBolt in **Accessibility Settings**. A full-control viewer can drag, long-press, scroll, type into supported fields, and use the **Device** menu for navigation and system actions. Device locking requires Android 9 or later and the host's power permission. Text and HTML clipboard sharing follows the system's clipboard access rules. On recent Android versions, reading local clipboard changes generally requires DeskBolt to have focus. Stop sharing from the host screen or its notification.
 
