@@ -1,5 +1,6 @@
 ## Commits since [v0.1.1-beta4](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta4)
 
+- feat(packaging): bundle verified desktop releases with reviewed settings ([8bab13f](https://github.com/jakepanlilio2000/DeskBolt/commit/8bab13f))
 - feat(viewer): show chassis sensor readings in hardware health ([10da498](https://github.com/jakepanlilio2000/DeskBolt/commit/10da498))
 - feat(viewer): dock live file browsers and open shell sessions ([967276c](https://github.com/jakepanlilio2000/DeskBolt/commit/967276c))
 - fix(ci): verify the Android signer and increment APK version codes ([104cf54](https://github.com/jakepanlilio2000/DeskBolt/commit/104cf54))
