@@ -7,6 +7,61 @@ Install the **Host** on the computer you want to reach and the **Viewer** on the
 
 The first connection shows the host certificate's SHA-256 fingerprint. Confirm it with the host administrator before accepting it. DeskBolt saves the approved fingerprint locally and alerts you if it changes.
 
+### Fleet Wall and command-line access
+
+Open an Address Book folder and choose **View > Fleet Wall**. Each desktop card shows its last reachability result and round-trip time when available. Connected desktop sessions supply a preview once a second. Visible Full Control sessions also request CPU, memory, and fixed-disk usage every five seconds. Dashes indicate unavailable or stale measurements. Select a card to return to Full Control or start the normal sign-in flow.
+
+Build the command-line client with `cargo build --release -p deskbolt-cli --locked`. For remote requests, first save and verify a direct connection in the Viewer. Use a unique saved name or UUID. The client opens the same address book read-only. Set `DESKBOLT_PHONEBOOK` to select a different database.
+
+Supply the password on standard input from a protected source. For a named password account, set `DESKBOLT_USER` and add the six-digit code on a second line when required. Close the input stream after the final line.
+
+```text
+deskbolt-cli inspect --json lab
+deskbolt-cli snapshot --json lab
+deskbolt-cli sync --mirror ./documents lab:/srv/documents
+```
+
+**Inspect** returns CPU model, architecture, core counts, uptime and current utilization. **Snapshot** includes processes, services and disks. Both require Full Control and system administration permission. **Sync** opens a file-only session and copies new and changed files into an existing remote directory. It overwrites changed files after verification and keeps remote-only files. It uses the default sync exclusions and can resume a matching partial copy.
+
+### Playbook reports and package checks
+
+Use `deskbolt-cli playbook plan.toml results.json --csv report.csv --html report.html` to check previously recorded outcomes. Choose new output filenames. The first host supplies the comparison text. A failed check skips the remaining steps for that host and returns a nonzero exit code after writing the reports.
+
+A plan uses an ordered `steps` array in JSON or TOML. Each entry needs a unique `id` and a `kind`. Use `RunCommand` with `expect_exit`, `UploadFile` with a hexadecimal `sha256`, or `ServiceAction` with `state`. The client evaluates results offline. For example, save this as `plan.toml` and the corresponding observation as `results.json`.
+
+```toml
+[[steps]]
+kind = "RunCommand"
+id = "health"
+expect_exit = 0
+```
+
+```json
+[{"host":"lab","results":[{"id":"health","exit_code":0,"output":"Ready"}]}]
+```
+
+Match each result to its step in order with the same `id` and an observed `exit_code`, `sha256`, or `state`. Text `output` is optional.
+
+Use `deskbolt-cli verify-update <binary> <manifest.json> <signature.hex> <public-key.hex>` for a local package check. Obtain the trusted key separately. The verifier checks the detached Ed25519 signature, byte count, and SHA-256 digest. Confirm the displayed version and target before installation. The command leaves installed services unchanged.
+
+### Connection options
+
+- **Nearby hosts** — Set `mdns = true` in the host's `config.toml`, restart it, and choose **Find nearby hosts** in Quick Connect. The list shows private IPv4 addresses and the host OS. Hover for the advertised fingerprint. Verify the actual fingerprint separately.
+- **QUIC** — Set `quic = true` on the host, allow UDP on its configured port, and enter `quic://hostname` in Quick Connect. Ordinary hostnames still use TCP.
+- **Jump host** — Choose a saved desktop connection or SSH bastion under **Jump host** in connection properties. Connect each intermediate tab first and leave it open. The host must permit tunnels. Each destination has its own certificate and sign-in.
+- **Restart** — After a host accepts a restart, leave the tab open. The viewer retries with increasing delays. Select **Cancel** to stop or **Send wake packet** to use the wake settings, if configured.
+- **Browser view** — Start `deskbolt-viewer --web-gateway 127.0.0.1:8443`, connect to the host, then select **Share in browser**. The read-only view runs on the same machine. Keep the generated URL private. Select **Stop sharing** or disconnect to end the stream.
+
+### Attended Quick Support
+
+For a self-hosted relay, set the same random `DESKBOLT_RELAY_KEY` of at least 32 characters on the relay, host, and viewer. Start `deskbolt-relay <bind-IP>:4900` on a reachable address. The default is loopback. Allow TCP and UDP on that port. The endpoints try direct QUIC and fall back to encrypted forwarding if UDP is unavailable. A host with source IP restrictions refuses relay support.
+
+1. Set the host password and create a fresh random session code, such as 32 random hexadecimal characters. Share the code privately. Local users may be able to see command-line arguments.
+2. Run `deskbolt-server --call-home <relay-address>:4900 --session-code <code>` on the host. The foreground `deskbolt-support` executable accepts the same options.
+3. In **Quick Connect**, select **Quick Support**. Enter the relay address, port, code, and fingerprint displayed by the host. Connect and sign in. The local user must approve the session.
+
+For a direct invitation, first obtain the host fingerprint from its foreground console. In **Quick Support** enter `viewer://<local-IP>`, the port, code and fingerprint. Start the viewer connection first. Run `deskbolt-server --call-home viewer://<viewer-IP>:4900 --session-code <code>` on the host, using the same port. The viewer accepts one connection on that interface for up to 90 seconds. This route requires an inbound connection to the viewer and no relay key.
+
 ### Desktop session controls
 
 - Select **Record Session**, choose a local .dbrec file, then select **Start Recording**. **Stop Recording** saves the indexed video and any active voice or system audio. Open the file in **Tools → Session Replay Player** to scrub the timeline, choose a display, change speed from ½× to 4×, or export that display with mixed audio as MP4 or WebM. Replay needs a compatible decoder for the video stored in the recording.
