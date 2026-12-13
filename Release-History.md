@@ -1,5 +1,6 @@
 ## Commits since [v0.1.1-beta2](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta2)
 
+- fix(android): respect mobile graphics limits on viewer startup ([2855f5b](https://github.com/jakepanlilio2000/DeskBolt/commit/2855f5b))
 - fix(ci): only package tags published from the current branch head ([46b3f7a](https://github.com/jakepanlilio2000/DeskBolt/commit/46b3f7a))
 - test(viewer): verify wake defaults when upgrading old address books ([a62eaee](https://github.com/jakepanlilio2000/DeskBolt/commit/a62eaee))
 - feat(viewer): wake saved desktops before a direct connection ([c718927](https://github.com/jakepanlilio2000/DeskBolt/commit/c718927))
