@@ -1,5 +1,6 @@
 ## Commits since [v0.1.1-beta2](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta2)
 
+- feat(editor): review remote text changes before saving ([dae42a0](https://github.com/jakepanlilio2000/DeskBolt/commit/dae42a0))
 - feat(viewer): read hardware health over pinned Redfish TLS ([6f239ce](https://github.com/jakepanlilio2000/DeskBolt/commit/6f239ce))
 - fix(android): respect mobile graphics limits on viewer startup ([2855f5b](https://github.com/jakepanlilio2000/DeskBolt/commit/2855f5b))
 - fix(ci): only package tags published from the current branch head ([46b3f7a](https://github.com/jakepanlilio2000/DeskBolt/commit/46b3f7a))
