@@ -1,14 +1,18 @@
-## Commits since [v0.1.1-beta5](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta5)
+## Commits since [v0.1.1-beta6](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta6)
 
-- docs(windows): explain portable hosting and tray controls ([474331d](https://github.com/jakepanlilio2000/DeskBolt/commit/474331d))
-- feat(host): open a Windows dashboard and minimize to the notification area ([ab222fa](https://github.com/jakepanlilio2000/DeskBolt/commit/ab222fa))
-- feat(packaging): install desktop and mobile launcher icons ([f79870c](https://github.com/jakepanlilio2000/DeskBolt/commit/f79870c))
-- feat(desktop): embed icons in windows executables, setup and application windows ([b380dc5](https://github.com/jakepanlilio2000/DeskBolt/commit/b380dc5))
-- feat(icons): render native application icons from the DeskBolt artwork ([95756b7](https://github.com/jakepanlilio2000/DeskBolt/commit/95756b7))
-- fix(viewer): keep sign-in controls visible in compact session windows ([4d5c688](https://github.com/jakepanlilio2000/DeskBolt/commit/4d5c688))
-- fix(host): allow interactive sign-in after the transport handshake ([49a6b4b](https://github.com/jakepanlilio2000/DeskBolt/commit/49a6b4b))
+The current source is covered by the latest release.
 
 Each release lists the project commits included since the previous release.
+
+## 0.1.1-beta6
+
+- docs(windows): explain portable hosting and tray controls (`474331d`)
+- feat(host): open a Windows dashboard and minimize to the notification area (`ab222fa`)
+- feat(packaging): install desktop and mobile launcher icons (`f79870c`)
+- feat(desktop): embed icons in windows executables, setup and application windows (`b380dc5`)
+- feat(icons): render native application icons from the DeskBolt artwork (`95756b7`)
+- fix(viewer): keep sign-in controls visible in compact session windows (`4d5c688`)
+- fix(host): allow interactive sign-in after the transport handshake (`49a6b4b`)
 
 ## 0.1.1-beta5
 
