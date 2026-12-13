@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
+**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source 6f75442](https://github.com/jakepanlilio2000/DeskBolt/tree/6f75442959e875639fcc1fee9ef89600b0b95a55)
 
 Start with the earliest step that fails. A reachable computer, an authenticated session, a live screen and permission to control that screen are four different checks. Change one thing at a time and repeat the same test.
 
@@ -67,6 +67,6 @@ Do not attach passwords, session codes, keys, address book databases or full con
 
 ## Recent changes
 
+- **In development** · fix(viewer): accept pasted host and port in connection forms ([6f75442](https://github.com/jakepanlilio2000/DeskBolt/commit/6f75442))
 - feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
 - fix(android): include the sensor stream dependency on mobile ([78ec2ab](https://github.com/jakepanlilio2000/DeskBolt/commit/78ec2ab))
-- docs: describe hardware readings, workspace controls and setup bundles ([83ca514](https://github.com/jakepanlilio2000/DeskBolt/commit/83ca514))
