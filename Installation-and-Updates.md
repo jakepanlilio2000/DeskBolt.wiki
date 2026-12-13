@@ -1,4 +1,6 @@
-Choose a version from [Releases](https://github.com/jakepanlilio2000/DeskBolt/releases). Get the installer and checksum list from that same release. These examples use [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9), a prerelease.
+**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta9` · [Source b69ec60](https://github.com/jakepanlilio2000/DeskBolt/tree/b69ec609efb3e88517467f3776bbc40c53bd7cea)
+
+Choose a version from [Releases](https://github.com/jakepanlilio2000/DeskBolt/releases). Get the installer and checksum list from that same release. These examples use [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9).
 
 ## Package chooser
 
@@ -14,6 +16,21 @@ Choose a version from [Releases](https://github.com/jakepanlilio2000/DeskBolt/re
 | Android | `android.apk` | [Viewer and attended screen sharing](https://github.com/jakepanlilio2000/DeskBolt/wiki/Android-Guide) |
 
 See the [setup reference](https://github.com/jakepanlilio2000/DeskBolt/wiki/Setup-and-Controls) for platform-specific installation commands. The desktop package builder and the fleet command-line client are separate programs.
+
+### Files published for v0.1.1-beta9
+
+- [`DeskBolt-v0.1.1-beta9-SHA256SUMS.txt`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta9/DeskBolt-v0.1.1-beta9-SHA256SUMS.txt)
+- [`DeskBolt-v0.1.1-beta9-android.apk`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta9/DeskBolt-v0.1.1-beta9-android.apk)
+- [`DeskBolt-v0.1.1-beta9-linux-x86_64.AppImage`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta9/DeskBolt-v0.1.1-beta9-linux-x86_64.AppImage)
+- [`DeskBolt-v0.1.1-beta9-linux-x86_64.tar.gz`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta9/DeskBolt-v0.1.1-beta9-linux-x86_64.tar.gz)
+- [`DeskBolt-v0.1.1-beta9-macos-universal.dmg`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta9/DeskBolt-v0.1.1-beta9-macos-universal.dmg)
+- [`DeskBolt-v0.1.1-beta9-windows-x64-setup.exe`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta9/DeskBolt-v0.1.1-beta9-windows-x64-setup.exe)
+- [`DeskBolt-v0.1.1-beta9-windows-x64.zip`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta9/DeskBolt-v0.1.1-beta9-windows-x64.zip)
+- [`deskbolt-0.1.1_beta9-1-x86_64.pkg.tar.zst`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta9/deskbolt-0.1.1_beta9-1-x86_64.pkg.tar.zst)
+- [`deskbolt-server-0.1.1-beta9-1.x86_64.rpm`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta9/deskbolt-server-0.1.1-beta9-1.x86_64.rpm)
+- [`deskbolt-server_0.1.1-beta9_amd64.deb`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta9/deskbolt-server_0.1.1-beta9_amd64.deb)
+- [`deskbolt-viewer-0.1.1-beta9-1.x86_64.rpm`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta9/deskbolt-viewer-0.1.1-beta9-1.x86_64.rpm)
+- [`deskbolt-viewer_0.1.1-beta9_amd64.deb`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta9/deskbolt-viewer_0.1.1-beta9_amd64.deb)
 
 ## Verify the file
 
@@ -56,3 +73,9 @@ If the values differ, stop. Check for a partial download, renamed file or mismat
 5. If the new version fails, record the symptom. Preserve newer data before returning to a known working installation.
 
 **Related** · [Branded bundles](https://github.com/jakepanlilio2000/DeskBolt/wiki/Package-Builder) · [Release history](https://github.com/jakepanlilio2000/DeskBolt/wiki/Release-History)
+
+## Recent changes
+
+- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- ci(release): ship and audit the package builder on desktop platforms ([5c94564](https://github.com/jakepanlilio2000/DeskBolt/commit/5c94564))
+- fix(installer): keep the DeskBolt icon when the setup theme loads ([9a7e9c1](https://github.com/jakepanlilio2000/DeskBolt/commit/9a7e9c1))

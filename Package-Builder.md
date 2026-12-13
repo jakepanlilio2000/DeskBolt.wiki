@@ -1,3 +1,5 @@
+**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta9` · [Source b69ec60](https://github.com/jakepanlilio2000/DeskBolt/tree/b69ec609efb3e88517467f3776bbc40c53bd7cea)
+
 Build a branded archive for a device owner to review locally. An archive contains a logo, proposed settings, a setup page and checksums. You can also include an original desktop release package. The builder leaves that package unchanged.
 
 ## Locate the tool
@@ -8,7 +10,7 @@ Build a branded archive for a device owner to review locally. An archive contain
 | Linux x86-64 tarball | `deskbolt-pkg-builder` in the extracted directory |
 | Universal macOS disk image | `bin/deskbolt-pkg-builder` |
 
-Use [beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) or a release containing the builder. Check `--help` if you are unsure which utility you have.
+Use [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) or a release containing the builder. Check `--help` if you are unsure which utility you have.
 
 ## 1. Prepare a small settings template
 
@@ -75,3 +77,9 @@ Extract all files into one folder. Open **Setup.html** locally.
 The logo appears on the setup page. It does not replace the application icon. Review settings with the owner, preserve existing restrictions and configure authentication locally. Opening the page does not start installation or grant access.
 
 **Related** · [Verify a release](https://github.com/jakepanlilio2000/DeskBolt/wiki/Installation-and-Updates) · [Host settings](https://github.com/jakepanlilio2000/DeskBolt/wiki/Host-Settings-and-Access) · [First connection](https://github.com/jakepanlilio2000/DeskBolt/wiki/First-Connection)
+
+## Recent changes
+
+- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- feat(packaging): build branded ZIP and tar bundles for local review ([2ffe372](https://github.com/jakepanlilio2000/DeskBolt/commit/2ffe372))
+- fix(installer): keep the DeskBolt icon when the setup theme loads ([9a7e9c1](https://github.com/jakepanlilio2000/DeskBolt/commit/9a7e9c1))

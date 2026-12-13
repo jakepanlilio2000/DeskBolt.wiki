@@ -1,3 +1,5 @@
+**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta9` · [Source b69ec60](https://github.com/jakepanlilio2000/DeskBolt/tree/b69ec609efb3e88517467f3776bbc40c53bd7cea)
+
 A session can carry text, microphone audio, computer playback and visual annotations. Start with only the channels needed for the task. Ask the other participants before sharing audio or recording.
 
 ## Choose how to communicate
@@ -41,3 +43,9 @@ Open **Viewers** to see participant names and who controls the host. With a sing
 **Ghost Cursors** lets participating operators share named pointer positions. A visible pointer does not grant control. Use **Annotate** for freehand marks, arrows, rectangles or a fading pointer. Select **Clear Annotations** when finished. The host must permit desktop messages. An overlay also depends on desktop support, particularly on Linux.
 
 **Related** · [Host permissions](https://github.com/jakepanlilio2000/DeskBolt/wiki/Host-Settings-and-Access) · [Desktop workspace](https://github.com/jakepanlilio2000/DeskBolt/wiki/Desktop-Workspace) · [Recording and replay](https://github.com/jakepanlilio2000/DeskBolt/wiki/Recording-and-Replay)
+
+## Recent changes
+
+- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- feat(viewer): detach terminal and file panes into native windows ([f9614aa](https://github.com/jakepanlilio2000/DeskBolt/commit/f9614aa))
+- feat(viewer): read hardware health over pinned Redfish TLS ([6f239ce](https://github.com/jakepanlilio2000/DeskBolt/commit/6f239ce))

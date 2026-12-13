@@ -1,3 +1,5 @@
+**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta9` · [Source b69ec60](https://github.com/jakepanlilio2000/DeskBolt/tree/b69ec609efb3e88517467f3776bbc40c53bd7cea)
+
 Use **Quick Connect** to check a new destination. Save a host when you need a recognizable name, a default mode or per-host preferences.
 
 ## Organize a saved host
@@ -45,3 +47,9 @@ Read the action and host name before pressing Enter. A **Connect** result can st
 Leave the tab open after an accepted restart. DeskBolt waits between attempts and retries. Choose **Cancel** to stop waiting. If available, **Send wake packet** uses the configured wake information. A host that needs someone to sign in locally may not return until that happens.
 
 **Next** · [Desktop workspace](https://github.com/jakepanlilio2000/DeskBolt/wiki/Desktop-Workspace) · [Wake and hardware health](https://github.com/jakepanlilio2000/DeskBolt/wiki/Wake-and-Hardware-Health) · [Fleet reports](https://github.com/jakepanlilio2000/DeskBolt/wiki/Fleet-and-Reports)
+
+## Recent changes
+
+- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- feat(viewer): expose window, scale and quality actions in quick search ([6d74dfa](https://github.com/jakepanlilio2000/DeskBolt/commit/6d74dfa))
+- feat(viewer): detach desktop tabs into independent windows ([cb85afe](https://github.com/jakepanlilio2000/DeskBolt/commit/cb85afe))

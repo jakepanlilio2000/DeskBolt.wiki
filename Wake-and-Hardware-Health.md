@@ -1,3 +1,5 @@
+**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta9` · [Source b69ec60](https://github.com/jakepanlilio2000/DeskBolt/tree/b69ec609efb3e88517467f3776bbc40c53bd7cea)
+
 **Auto-Wake on Connect** asks a sleeping desktop to wake before a direct connection. **Hardware Health** reads a separate management controller. A desktop can be offline while its controller is still reachable.
 
 ## Configure a direct wake
@@ -26,7 +28,7 @@ Use a controller you are authorized to monitor. Obtain its management address an
 3. Supply the controller's approved read-only credentials and save. Open the host's connection menu and choose **Hardware Health**.
 4. Compare the system IDs and chassis labels against the intended hardware. Close the window when finished to cancel outstanding requests.
 
-The viewer verifies the controller independently of the desktop certificate. A changed management certificate needs its own verification. **WS-Management** is a separate protocol choice. The Redfish view in beta9 reads status and sensors.
+The viewer verifies the controller independently of the desktop certificate. A changed management certificate needs its own verification. **WS-Management** is a separate protocol choice. The Redfish view reads status and sensors.
 
 ## Interpret the panel
 
@@ -42,3 +44,9 @@ The viewer verifies the controller independently of the desktop certificate. A c
 The panel reads up to eight systems, four distinct linked chassis and 96 individual sensor links per chassis, alongside thermal and power summaries. Some controllers expose only a subset. A missing or timed-out reading does not establish that a component is healthy. Check controller access and available sensors before diagnosing missing hardware.
 
 **Related** · [Host identity](https://github.com/jakepanlilio2000/DeskBolt/wiki/First-Connection) · [Fleet Wall](https://github.com/jakepanlilio2000/DeskBolt/wiki/Fleet-and-Reports) · [Troubleshooting](https://github.com/jakepanlilio2000/DeskBolt/wiki/Troubleshooting)
+
+## Recent changes
+
+- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- feat(viewer): show health across linked systems and modern sensors ([d04133f](https://github.com/jakepanlilio2000/DeskBolt/commit/d04133f))
+- feat(viewer): show chassis sensor readings in hardware health ([10da498](https://github.com/jakepanlilio2000/DeskBolt/commit/10da498))

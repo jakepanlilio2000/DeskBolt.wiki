@@ -1,3 +1,5 @@
+**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta9` · [Source b69ec60](https://github.com/jakepanlilio2000/DeskBolt/tree/b69ec609efb3e88517467f3776bbc40c53bd7cea)
+
 Use the clipboard for small items, **File Transfer** for actual files, and **Compare & Sync** for groups of files. Confirm which host and directory are active before sending anything.
 
 ## Pick the right transfer method
@@ -58,3 +60,9 @@ Choose **Back to editor** to revise or **Confirm upload** to write the change. R
 For a changing log, choose **Tail Live Log** and enable **Follow**. Use [a split pane](https://github.com/jakepanlilio2000/DeskBolt/wiki/Desktop-Workspace) to keep the log beside the desktop.
 
 **Related** · [Access to folders](https://github.com/jakepanlilio2000/DeskBolt/wiki/Host-Settings-and-Access) · [Troubleshooting](https://github.com/jakepanlilio2000/DeskBolt/wiki/Troubleshooting)
+
+## Recent changes
+
+- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- feat(editor): align inserted and deleted lines in upload review ([0ed0e3f](https://github.com/jakepanlilio2000/DeskBolt/commit/0ed0e3f))
+- feat(editor): review remote text changes before saving ([dae42a0](https://github.com/jakepanlilio2000/DeskBolt/commit/dae42a0))

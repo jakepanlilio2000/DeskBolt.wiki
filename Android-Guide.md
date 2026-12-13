@@ -1,8 +1,12 @@
-The [beta9 APK](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) includes the viewer and host. It supports Android 8.0 or newer and includes `arm64-v8a` and `x86_64` libraries. Check the guest architecture when using an emulator. The desktop CPU alone does not identify the guest.
+**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta9` · [Source b69ec60](https://github.com/jakepanlilio2000/DeskBolt/tree/b69ec609efb3e88517467f3776bbc40c53bd7cea)
+
+Download [`DeskBolt-v0.1.1-beta9-android.apk`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta9/DeskBolt-v0.1.1-beta9-android.apk) from [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9).
+
+The Android app includes the viewer and host. It supports Android 8.0 or newer and includes `arm64-v8a` and `x86_64` libraries. Check the guest architecture when using an emulator. The desktop CPU alone does not identify the guest.
 
 ## Install or update
 
-1. Get `DeskBolt-v0.1.1-beta9-android.apk` and its checksum list from the same release.
+1. Choose a release that includes an APK. Get the APK and checksum list from that same release.
 2. Verify the APK, then open it on the intended device or emulator instance.
 3. Check that the app opens and that existing saved connections are still present before changing anything.
 
@@ -14,13 +18,13 @@ The [beta9 APK](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1
 | Signing certificate SHA-256 | The identity signing the app. This matters for updates. |
 | Host certificate SHA-256 | The computer you connect to. This is separate from app signing. |
 
-The **beta9 file** SHA-256 is
+The **v0.1.1-beta9 APK file** SHA-256 is
 
 ```text
 e925706ad7a5e7adecd9e108c4f4ebb00c9f72242f471f790f38afc21dc46258
 ```
 
-The verified **beta7 and beta9 signing certificate** SHA-256 is
+For comparison, the **historical v0.1.1-beta7 and v0.1.1-beta9** packages shared this signing certificate SHA-256. Verify the signer of a new build separately.
 
 ```text
 A2:D1:38:44:8E:E2:ED:D8:ED:CE:71:78:2A:AC:4F:40:77:F4:17:AA:BD:F0:D8:9D:1B:7D:C1:C8:64:1A:58:94
@@ -56,3 +60,9 @@ Open **DeskBolt Host**, set a password and choose **Start Sharing**. Confirm the
 A permitted viewer can use **Device** navigation, drag, long-press and type in supported fields. Some apps restrict capture or input. Bring DeskBolt to the foreground when testing clipboard changes. Stop sharing from the host screen or notification and check that the viewer disconnects.
 
 **Related** · [First connection](https://github.com/jakepanlilio2000/DeskBolt/wiki/First-Connection) · [Desktop workspace](https://github.com/jakepanlilio2000/DeskBolt/wiki/Desktop-Workspace)
+
+## Recent changes
+
+- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- fix(viewer): separate two-finger taps from scrolling per session ([2695ac2](https://github.com/jakepanlilio2000/DeskBolt/commit/2695ac2))
+- feat(packaging): install desktop and mobile launcher icons ([f79870c](https://github.com/jakepanlilio2000/DeskBolt/commit/f79870c))

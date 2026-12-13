@@ -1,3 +1,5 @@
+**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta9` · [Source b69ec60](https://github.com/jakepanlilio2000/DeskBolt/tree/b69ec609efb3e88517467f3776bbc40c53bd7cea)
+
 Use **Fleet Wall** to see which saved desktops are reachable. Use the command-line client to inspect a verified host or turn previously collected observations into reports.
 
 ## Read a folder at a glance
@@ -83,3 +85,9 @@ Keep step IDs unique and the results in plan order. A `RunCommand` matches `expe
 `deskbolt-cli verify-update <binary> <manifest.json> <signature.hex> <public-key.hex>` checks the detached signature, byte count and SHA-256 digest. Obtain the trusted public key independently. Confirm the reported version and platform before proceeding. This local check does not install or restart a host. A release checksum list alone cannot replace the signed manifest.
 
 **Related** · [Folder and host properties](https://github.com/jakepanlilio2000/DeskBolt/wiki/Address-Book-and-Connections) · [File sync](https://github.com/jakepanlilio2000/DeskBolt/wiki/Clipboard-and-Files) · [Package builder](https://github.com/jakepanlilio2000/DeskBolt/wiki/Package-Builder)
+
+## Recent changes
+
+- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- feat(desktop): embed icons in windows executables, setup and application windows ([b380dc5](https://github.com/jakepanlilio2000/DeskBolt/commit/b380dc5))
+- feat(cli): support named host sign-in with a one-time code ([50aeec4](https://github.com/jakepanlilio2000/DeskBolt/commit/50aeec4))

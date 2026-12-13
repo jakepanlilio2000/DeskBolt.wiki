@@ -1,3 +1,5 @@
+**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta9` · [Source b69ec60](https://github.com/jakepanlilio2000/DeskBolt/tree/b69ec609efb3e88517467f3776bbc40c53bd7cea)
+
 Use this guide on the computer being shared. Keep a local way to reach it while changing access policy. For the connection sequence, see [First connection](https://github.com/jakepanlilio2000/DeskBolt/wiki/First-Connection).
 
 ## Check the active configuration
@@ -59,3 +61,9 @@ Test with a representative restricted account. Confirm that it can do its intend
 Keep configuration files, private keys, one-time codes and address book databases out of support tickets. Record the time, mode, version and exact error text instead.
 
 **Related** · [Connection choices](https://github.com/jakepanlilio2000/DeskBolt/wiki/Address-Book-and-Connections) · [File access](https://github.com/jakepanlilio2000/DeskBolt/wiki/Clipboard-and-Files) · [Troubleshooting](https://github.com/jakepanlilio2000/DeskBolt/wiki/Troubleshooting)
+
+## Recent changes
+
+- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- feat(host): open a Windows dashboard and minimize to the notification area ([ab222fa](https://github.com/jakepanlilio2000/DeskBolt/commit/ab222fa))
+- fix(host): allow interactive sign-in after the transport handshake ([49a6b4b](https://github.com/jakepanlilio2000/DeskBolt/commit/49a6b4b))

@@ -1,3 +1,5 @@
+**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta9` · [Source b69ec60](https://github.com/jakepanlilio2000/DeskBolt/tree/b69ec609efb3e88517467f3776bbc40c53bd7cea)
+
 **Goal** · Confirm that you can see the right computer, sign in and disconnect cleanly. Have someone at the host for the first connection.
 
 The **Host** shares its screen. The **Viewer** opens it. One computer can run both for a local check.
@@ -36,3 +38,9 @@ If **Expected** and **Received** differ, choose **Disconnect**. Check for an add
 Choose **Disconnect Active** or close the session tab. Check the viewer count on the host. On a portable host, use **Stop Sharing** when finished. Minimizing keeps sharing active.
 
 **Next** · [Save a connection](https://github.com/jakepanlilio2000/DeskBolt/wiki/Address-Book-and-Connections) · [Review permissions](https://github.com/jakepanlilio2000/DeskBolt/wiki/Host-Settings-and-Access) · [Troubleshooting](https://github.com/jakepanlilio2000/DeskBolt/wiki/Troubleshooting)
+
+## Recent changes
+
+- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- fix(viewer): keep waiting for wake when input is released ([673a482](https://github.com/jakepanlilio2000/DeskBolt/commit/673a482))
+- feat(host): open a Windows dashboard and minimize to the notification area ([ab222fa](https://github.com/jakepanlilio2000/DeskBolt/commit/ab222fa))

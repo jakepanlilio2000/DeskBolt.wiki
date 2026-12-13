@@ -1,3 +1,5 @@
+**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta9` · [Source b69ec60](https://github.com/jakepanlilio2000/DeskBolt/tree/b69ec609efb3e88517467f3776bbc40c53bd7cea)
+
 Choose a layout according to what needs to stay visible. A **tab** represents a session. A **pane** places another view beside it. A separate **window** can move to another local display.
 
 ## Keep two views visible
@@ -48,3 +50,9 @@ The codec badge shows the active path. A software or tile path can be normal whe
 **Blank Remote Screen** and **Lock Remote Keyboard & Mouse** are separate, permission-controlled actions. Agree on a recovery plan with the host user before using either. Some desktops also capture a blanking overlay in the remote image. If the viewer goes black after a change, reverse that change and have the local user confirm the display state.
 
 **Related** · [Files and clipboard](https://github.com/jakepanlilio2000/DeskBolt/wiki/Clipboard-and-Files) · [Sharing control](https://github.com/jakepanlilio2000/DeskBolt/wiki/Audio-and-Collaboration) · [Android gestures](https://github.com/jakepanlilio2000/DeskBolt/wiki/Android-Guide)
+
+## Recent changes
+
+- **In development** · feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
+- fix(viewer): separate two-finger taps from scrolling per session ([2695ac2](https://github.com/jakepanlilio2000/DeskBolt/commit/2695ac2))
+- feat(viewer): detach terminal and file panes into native windows ([f9614aa](https://github.com/jakepanlilio2000/DeskBolt/commit/f9614aa))
