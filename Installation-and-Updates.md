@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta9` · [Source 4a3ee95](https://github.com/jakepanlilio2000/DeskBolt/tree/4a3ee9549ca29c171b3a7e8068b194b8632591b1)
+**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
 
 Choose a version from [Releases](https://github.com/jakepanlilio2000/DeskBolt/releases). Get the installer and checksum list from that same release. These examples use [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9).
 

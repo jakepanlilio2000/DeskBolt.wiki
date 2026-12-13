@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta9` · [Source 4a3ee95](https://github.com/jakepanlilio2000/DeskBolt/tree/4a3ee9549ca29c171b3a7e8068b194b8632591b1)
+**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
 
 Build a branded archive for a device owner to review locally. An archive contains a logo, proposed settings, a setup page and checksums. You can also include an original desktop release package. The builder leaves that package unchanged.
 

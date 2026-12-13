@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta9` · [Source 4a3ee95](https://github.com/jakepanlilio2000/DeskBolt/tree/4a3ee9549ca29c171b3a7e8068b194b8632591b1)
+**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta10` · [Source a195f03](https://github.com/jakepanlilio2000/DeskBolt/tree/a195f030d3358a13e13157392e3ac0f7b792e95c)
 
 A session can carry text, microphone audio, computer playback and visual annotations. Start with only the channels needed for the task. Ask the other participants before sharing audio or recording.
 
