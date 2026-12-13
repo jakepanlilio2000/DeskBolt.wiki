@@ -1,5 +1,6 @@
 ## Commits since [v0.1.1-beta4](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta4)
 
+- feat(viewer): dock live file browsers and open shell sessions ([967276c](https://github.com/jakepanlilio2000/DeskBolt/commit/967276c))
 - fix(ci): verify the Android signer and increment APK version codes ([104cf54](https://github.com/jakepanlilio2000/DeskBolt/commit/104cf54))
 
 Each release lists the project commits included since the previous release.
