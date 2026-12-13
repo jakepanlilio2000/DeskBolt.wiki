@@ -1,6 +1,6 @@
 ## Commits since [v0.1.1-beta4](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta4)
 
-The current source is covered by the latest release.
+- fix(ci): verify the Android signer and increment APK version codes ([104cf54](https://github.com/jakepanlilio2000/DeskBolt/commit/104cf54))
 
 Each release lists the project commits included since the previous release.
 
