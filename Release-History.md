@@ -1,5 +1,6 @@
 ## Commits since [v0.1.1-beta7](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta7)
 
+- fix(viewer): separate two-finger taps from scrolling per session ([2695ac2](https://github.com/jakepanlilio2000/DeskBolt/commit/2695ac2))
 - feat(viewer): expose window, scale and quality actions in quick search ([6d74dfa](https://github.com/jakepanlilio2000/DeskBolt/commit/6d74dfa))
 - feat(viewer): detach terminal and file panes into native windows ([f9614aa](https://github.com/jakepanlilio2000/DeskBolt/commit/f9614aa))
 - feat(editor): align inserted and deleted lines in upload review ([0ed0e3f](https://github.com/jakepanlilio2000/DeskBolt/commit/0ed0e3f))
