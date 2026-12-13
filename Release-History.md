@@ -1,5 +1,6 @@
 ## Commits since [v0.1.1-beta2](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta2)
 
+- feat(viewer): find saved connections and actions with Ctrl+K ([4b51062](https://github.com/jakepanlilio2000/DeskBolt/commit/4b51062))
 - feat(editor): review remote text changes before saving ([dae42a0](https://github.com/jakepanlilio2000/DeskBolt/commit/dae42a0))
 - feat(viewer): read hardware health over pinned Redfish TLS ([6f239ce](https://github.com/jakepanlilio2000/DeskBolt/commit/6f239ce))
 - fix(android): respect mobile graphics limits on viewer startup ([2855f5b](https://github.com/jakepanlilio2000/DeskBolt/commit/2855f5b))
