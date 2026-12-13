@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source 919d96e](https://github.com/jakepanlilio2000/DeskBolt/tree/919d96ec4084eb805abaebcc7da03fee5eb0a050)
+**Latest published version** [v0.1.1-beta11](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta11) · **Workspace version** `0.1.1-beta11` · [Source 006e86e](https://github.com/jakepanlilio2000/DeskBolt/tree/006e86ea0be8b5653789b5d7dd1989a1f7628382)
 
 Use a local `.dbrec` file to review a session in the viewer. Use MP4 or WebM when a recipient needs a standard video of one display. Keep the original recording until you have checked the export.
 

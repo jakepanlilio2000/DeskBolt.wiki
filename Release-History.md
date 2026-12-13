@@ -1,13 +1,17 @@
-**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source 919d96e](https://github.com/jakepanlilio2000/DeskBolt/tree/919d96ec4084eb805abaebcc7da03fee5eb0a050)
+**Latest published version** [v0.1.1-beta11](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta11) · **Workspace version** `0.1.1-beta11` · [Source 006e86e](https://github.com/jakepanlilio2000/DeskBolt/tree/006e86ea0be8b5653789b5d7dd1989a1f7628382)
 
-## Commits since [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10)
+## Commits since [v0.1.1-beta11](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta11)
 
-- docs(android): explain private network and emulator connections ([919d96e](https://github.com/jakepanlilio2000/DeskBolt/commit/919d96e))
-- feat(android): show connection details and configure attended sharing ([c1369ae](https://github.com/jakepanlilio2000/DeskBolt/commit/c1369ae))
-- chore(repo): keep workspace tooling and planning notes local ([a713612](https://github.com/jakepanlilio2000/DeskBolt/commit/a713612))
-- fix(viewer): accept pasted host and port in connection forms ([6f75442](https://github.com/jakepanlilio2000/DeskBolt/commit/6f75442))
+The current source is covered by the latest release.
 
 Each release lists the project commits included since the previous release.
+
+## 0.1.1-beta11
+
+- docs(android): explain private network and emulator connections (`919d96e`)
+- feat(android): show connection details and configure attended sharing (`c1369ae`)
+- chore(repo): keep workspace tooling and planning notes local (`a713612`)
+- fix(viewer): accept pasted host and port in connection forms (`6f75442`)
 
 ## 0.1.1-beta10
 

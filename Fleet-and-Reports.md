@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source 919d96e](https://github.com/jakepanlilio2000/DeskBolt/tree/919d96ec4084eb805abaebcc7da03fee5eb0a050)
+**Latest published version** [v0.1.1-beta11](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta11) · **Workspace version** `0.1.1-beta11` · [Source 006e86e](https://github.com/jakepanlilio2000/DeskBolt/tree/006e86ea0be8b5653789b5d7dd1989a1f7628382)
 
 Use **Fleet Wall** to see which saved desktops are reachable. Use the command-line client to inspect a verified host or turn previously collected observations into reports.
 
@@ -16,7 +16,7 @@ A dash represents unavailable or stale data. It does not mean zero usage. If a c
 
 ## Choose a command
 
-The client can be built from the [source tree](https://github.com/jakepanlilio2000/DeskBolt/tree/v0.1.1-beta10) with `cargo build --release -p deskbolt-cli --locked`. The desktop archive's `deskbolt-pkg-builder` has a different purpose.
+The client can be built from the [source tree](https://github.com/jakepanlilio2000/DeskBolt/tree/v0.1.1-beta11) with `cargo build --release -p deskbolt-cli --locked`. The desktop archive's `deskbolt-pkg-builder` has a different purpose.
 
 | Command | What it does | Requires a saved host? |
 | --- | --- | --- |

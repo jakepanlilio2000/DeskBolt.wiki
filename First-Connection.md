@@ -1,4 +1,4 @@
-**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source 919d96e](https://github.com/jakepanlilio2000/DeskBolt/tree/919d96ec4084eb805abaebcc7da03fee5eb0a050)
+**Latest published version** [v0.1.1-beta11](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta11) · **Workspace version** `0.1.1-beta11` · [Source 006e86e](https://github.com/jakepanlilio2000/DeskBolt/tree/006e86ea0be8b5653789b5d7dd1989a1f7628382)
 
 **Goal** · Confirm that you can see the right computer, sign in and disconnect cleanly. Have someone at the host for the first connection.
 
@@ -41,6 +41,6 @@ Choose **Disconnect Active** or close the session tab. Check the viewer count on
 
 ## Recent changes
 
-- **In development** · feat(android): show connection details and configure attended sharing ([c1369ae](https://github.com/jakepanlilio2000/DeskBolt/commit/c1369ae))
-- **In development** · fix(viewer): accept pasted host and port in connection forms ([6f75442](https://github.com/jakepanlilio2000/DeskBolt/commit/6f75442))
+- feat(android): show connection details and configure attended sharing ([c1369ae](https://github.com/jakepanlilio2000/DeskBolt/commit/c1369ae))
+- fix(viewer): accept pasted host and port in connection forms ([6f75442](https://github.com/jakepanlilio2000/DeskBolt/commit/6f75442))
 - feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))

@@ -1,6 +1,6 @@
-**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source 919d96e](https://github.com/jakepanlilio2000/DeskBolt/tree/919d96ec4084eb805abaebcc7da03fee5eb0a050)
+**Latest published version** [v0.1.1-beta11](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta11) · **Workspace version** `0.1.1-beta11` · [Source 006e86e](https://github.com/jakepanlilio2000/DeskBolt/tree/006e86ea0be8b5653789b5d7dd1989a1f7628382)
 
-Download [`DeskBolt-v0.1.1-beta10-android.apk`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta10/DeskBolt-v0.1.1-beta10-android.apk) from [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10).
+Download [`DeskBolt-v0.1.1-beta11-android.apk`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta11/DeskBolt-v0.1.1-beta11-android.apk) from [v0.1.1-beta11](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta11).
 
 The Android app includes the viewer and host. It supports Android 8.0 or newer and includes `arm64-v8a` and `x86_64` libraries. Check the guest architecture when using an emulator. The desktop CPU alone does not identify the guest.
 
@@ -18,10 +18,10 @@ The Android app includes the viewer and host. It supports Android 8.0 or newer a
 | Signing certificate SHA-256 | The identity signing the app. This matters for updates. |
 | Host certificate SHA-256 | The computer you connect to. This is separate from app signing. |
 
-The **v0.1.1-beta10 APK file** SHA-256 is
+The **v0.1.1-beta11 APK file** SHA-256 is
 
 ```text
-aea6f72add93f631af01f41d5cfdb349cd62937255558703970bb13fc5fa2a49
+e6b14c0405db3901b8bec489ea92cc39c81d613a056f182f11e5a057abdae261
 ```
 
 For comparison, the **historical v0.1.1-beta7 and v0.1.1-beta9** packages shared this signing certificate SHA-256. Verify the signer of a new build separately.
@@ -96,6 +96,6 @@ Connection preferences are kept on the device. Enter a fresh password for each s
 
 ## Recent changes
 
-- **In development** · docs(android): explain private network and emulator connections ([919d96e](https://github.com/jakepanlilio2000/DeskBolt/commit/919d96e))
-- **In development** · feat(android): show connection details and configure attended sharing ([c1369ae](https://github.com/jakepanlilio2000/DeskBolt/commit/c1369ae))
-- **In development** · fix(viewer): accept pasted host and port in connection forms ([6f75442](https://github.com/jakepanlilio2000/DeskBolt/commit/6f75442))
+- docs(android): explain private network and emulator connections ([919d96e](https://github.com/jakepanlilio2000/DeskBolt/commit/919d96e))
+- feat(android): show connection details and configure attended sharing ([c1369ae](https://github.com/jakepanlilio2000/DeskBolt/commit/c1369ae))
+- fix(viewer): accept pasted host and port in connection forms ([6f75442](https://github.com/jakepanlilio2000/DeskBolt/commit/6f75442))

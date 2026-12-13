@@ -1,6 +1,6 @@
-**Latest published version** [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10) · **Workspace version** `0.1.1-beta10` · [Source 919d96e](https://github.com/jakepanlilio2000/DeskBolt/tree/919d96ec4084eb805abaebcc7da03fee5eb0a050)
+**Latest published version** [v0.1.1-beta11](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta11) · **Workspace version** `0.1.1-beta11` · [Source 006e86e](https://github.com/jakepanlilio2000/DeskBolt/tree/006e86ea0be8b5653789b5d7dd1989a1f7628382)
 
-Choose a version from [Releases](https://github.com/jakepanlilio2000/DeskBolt/releases). Get the installer and checksum list from that same release. These examples use [v0.1.1-beta10](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta10).
+Choose a version from [Releases](https://github.com/jakepanlilio2000/DeskBolt/releases). Get the installer and checksum list from that same release. These examples use [v0.1.1-beta11](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta11).
 
 ## Package chooser
 
@@ -17,20 +17,20 @@ Choose a version from [Releases](https://github.com/jakepanlilio2000/DeskBolt/re
 
 See the [setup reference](https://github.com/jakepanlilio2000/DeskBolt/wiki/Setup-and-Controls) for platform-specific installation commands. The desktop package builder and the fleet command-line client are separate programs.
 
-### Files published for v0.1.1-beta10
+### Files published for v0.1.1-beta11
 
-- [`DeskBolt-v0.1.1-beta10-SHA256SUMS.txt`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta10/DeskBolt-v0.1.1-beta10-SHA256SUMS.txt)
-- [`DeskBolt-v0.1.1-beta10-android.apk`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta10/DeskBolt-v0.1.1-beta10-android.apk)
-- [`DeskBolt-v0.1.1-beta10-linux-x86_64.AppImage`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta10/DeskBolt-v0.1.1-beta10-linux-x86_64.AppImage)
-- [`DeskBolt-v0.1.1-beta10-linux-x86_64.tar.gz`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta10/DeskBolt-v0.1.1-beta10-linux-x86_64.tar.gz)
-- [`DeskBolt-v0.1.1-beta10-macos-universal.dmg`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta10/DeskBolt-v0.1.1-beta10-macos-universal.dmg)
-- [`DeskBolt-v0.1.1-beta10-windows-x64-setup.exe`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta10/DeskBolt-v0.1.1-beta10-windows-x64-setup.exe)
-- [`DeskBolt-v0.1.1-beta10-windows-x64.zip`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta10/DeskBolt-v0.1.1-beta10-windows-x64.zip)
-- [`deskbolt-0.1.1_beta10-1-x86_64.pkg.tar.zst`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta10/deskbolt-0.1.1_beta10-1-x86_64.pkg.tar.zst)
-- [`deskbolt-server-0.1.1-beta10-1.x86_64.rpm`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta10/deskbolt-server-0.1.1-beta10-1.x86_64.rpm)
-- [`deskbolt-server_0.1.1-beta10_amd64.deb`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta10/deskbolt-server_0.1.1-beta10_amd64.deb)
-- [`deskbolt-viewer-0.1.1-beta10-1.x86_64.rpm`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta10/deskbolt-viewer-0.1.1-beta10-1.x86_64.rpm)
-- [`deskbolt-viewer_0.1.1-beta10_amd64.deb`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta10/deskbolt-viewer_0.1.1-beta10_amd64.deb)
+- [`DeskBolt-v0.1.1-beta11-SHA256SUMS.txt`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta11/DeskBolt-v0.1.1-beta11-SHA256SUMS.txt)
+- [`DeskBolt-v0.1.1-beta11-android.apk`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta11/DeskBolt-v0.1.1-beta11-android.apk)
+- [`DeskBolt-v0.1.1-beta11-linux-x86_64.AppImage`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta11/DeskBolt-v0.1.1-beta11-linux-x86_64.AppImage)
+- [`DeskBolt-v0.1.1-beta11-linux-x86_64.tar.gz`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta11/DeskBolt-v0.1.1-beta11-linux-x86_64.tar.gz)
+- [`DeskBolt-v0.1.1-beta11-macos-universal.dmg`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta11/DeskBolt-v0.1.1-beta11-macos-universal.dmg)
+- [`DeskBolt-v0.1.1-beta11-windows-x64-setup.exe`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta11/DeskBolt-v0.1.1-beta11-windows-x64-setup.exe)
+- [`DeskBolt-v0.1.1-beta11-windows-x64.zip`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta11/DeskBolt-v0.1.1-beta11-windows-x64.zip)
+- [`deskbolt-0.1.1_beta11-1-x86_64.pkg.tar.zst`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta11/deskbolt-0.1.1_beta11-1-x86_64.pkg.tar.zst)
+- [`deskbolt-server-0.1.1-beta11-1.x86_64.rpm`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta11/deskbolt-server-0.1.1-beta11-1.x86_64.rpm)
+- [`deskbolt-server_0.1.1-beta11_amd64.deb`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta11/deskbolt-server_0.1.1-beta11_amd64.deb)
+- [`deskbolt-viewer-0.1.1-beta11-1.x86_64.rpm`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta11/deskbolt-viewer-0.1.1-beta11-1.x86_64.rpm)
+- [`deskbolt-viewer_0.1.1-beta11_amd64.deb`](https://github.com/jakepanlilio2000/DeskBolt/releases/download/v0.1.1-beta11/deskbolt-viewer_0.1.1-beta11_amd64.deb)
 
 ## Verify the file
 
@@ -39,19 +39,19 @@ Find the exact filename in the release's `SHA256SUMS.txt`. Compare all 64 hexade
 **Windows** · Run in PowerShell from the download directory.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\DeskBolt-v0.1.1-beta10-windows-x64.zip
+Get-FileHash -Algorithm SHA256 .\DeskBolt-v0.1.1-beta11-windows-x64.zip
 ```
 
 **Linux**
 
 ```sh
-sha256sum DeskBolt-v0.1.1-beta10-linux-x86_64.tar.gz
+sha256sum DeskBolt-v0.1.1-beta11-linux-x86_64.tar.gz
 ```
 
 **macOS**
 
 ```sh
-shasum -a 256 DeskBolt-v0.1.1-beta10-macos-universal.dmg
+shasum -a 256 DeskBolt-v0.1.1-beta11-macos-universal.dmg
 ```
 
 If the values differ, stop. Check for a partial download, renamed file or mismatched version. Obtain a fresh copy before running it.
@@ -76,6 +76,6 @@ If the values differ, stop. Check for a partial download, renamed file or mismat
 
 ## Recent changes
 
-- **In development** · chore(repo): keep workspace tooling and planning notes local ([a713612](https://github.com/jakepanlilio2000/DeskBolt/commit/a713612))
+- chore(repo): keep workspace tooling and planning notes local ([a713612](https://github.com/jakepanlilio2000/DeskBolt/commit/a713612))
 - feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
 - ci(release): ship and audit the package builder on desktop platforms ([5c94564](https://github.com/jakepanlilio2000/DeskBolt/commit/5c94564))
