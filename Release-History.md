@@ -1,6 +1,8 @@
+**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta9` · [Source 1d52270](https://github.com/jakepanlilio2000/DeskBolt/tree/1d522704e5063dd9e172a91fcccd41e54884f482)
+
 ## Commits since [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9)
 
-The current source is covered by the latest release.
+- feat(wiki): render all 17 guides from versioned sources and release assets ([1d52270](https://github.com/jakepanlilio2000/DeskBolt/commit/1d52270))
 
 Each release lists the project commits included since the previous release.
 

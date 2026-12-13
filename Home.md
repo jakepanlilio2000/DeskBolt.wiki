@@ -1,9 +1,8 @@
+**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9) · **Workspace version** `0.1.1-beta9` · [Source 1d52270](https://github.com/jakepanlilio2000/DeskBolt/tree/1d522704e5063dd9e172a91fcccd41e54884f482)
+
 DeskBolt is a self-hosted remote desktop, file transfer, and system administration suite.
 
-**Latest published version** [v0.1.1-beta9](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta9)  
-**Workspace version** `0.1.1-beta9`
-
-[Setup and controls](https://github.com/jakepanlilio2000/DeskBolt/wiki/Setup-and-Controls) · [Release history](https://github.com/jakepanlilio2000/DeskBolt/wiki/Release-History)
+[User guide](https://github.com/jakepanlilio2000/DeskBolt/wiki/User-Guide) · [First connection](https://github.com/jakepanlilio2000/DeskBolt/wiki/First-Connection) · [Setup and controls](https://github.com/jakepanlilio2000/DeskBolt/wiki/Setup-and-Controls) · [Release history](https://github.com/jakepanlilio2000/DeskBolt/wiki/Release-History)
 
 ## Core capabilities
 
