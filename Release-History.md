@@ -1,5 +1,6 @@
 ## Commits since [v0.1.1-beta5](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta5)
 
+- docs(windows): explain portable hosting and tray controls ([474331d](https://github.com/jakepanlilio2000/DeskBolt/commit/474331d))
 - feat(host): open a Windows dashboard and minimize to the notification area ([ab222fa](https://github.com/jakepanlilio2000/DeskBolt/commit/ab222fa))
 - feat(packaging): install desktop and mobile launcher icons ([f79870c](https://github.com/jakepanlilio2000/DeskBolt/commit/f79870c))
 - feat(desktop): embed icons in windows executables, setup and application windows ([b380dc5](https://github.com/jakepanlilio2000/DeskBolt/commit/b380dc5))
