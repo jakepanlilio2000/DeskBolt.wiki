@@ -1,6 +1,6 @@
 ## Commits since [v0.1.1-beta2](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta2)
 
-The current source is covered by the latest release.
+- fix(android): bundle the native runtime required by the host ([973bbf7](https://github.com/jakepanlilio2000/DeskBolt/commit/973bbf7))
 
 Each release lists the project commits included since the previous release.
 
