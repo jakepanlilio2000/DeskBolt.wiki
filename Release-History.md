@@ -1,5 +1,6 @@
 ## Commits since [v0.1.1-beta2](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta2)
 
+- feat(viewer): wake saved desktops before a direct connection ([c718927](https://github.com/jakepanlilio2000/DeskBolt/commit/c718927))
 - fix(android): bundle the native runtime required by the host ([973bbf7](https://github.com/jakepanlilio2000/DeskBolt/commit/973bbf7))
 
 Each release lists the project commits included since the previous release.
