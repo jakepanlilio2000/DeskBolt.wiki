@@ -1,6 +1,8 @@
 ## Commits since [v0.1.1-beta7](https://github.com/jakepanlilio2000/DeskBolt/releases/tag/v0.1.1-beta7)
 
-The current source is covered by the latest release.
+- feat(editor): align inserted and deleted lines in upload review ([0ed0e3f](https://github.com/jakepanlilio2000/DeskBolt/commit/0ed0e3f))
+- fix(viewer): keep waiting for wake when input is released ([673a482](https://github.com/jakepanlilio2000/DeskBolt/commit/673a482))
+- feat(viewer): show health across linked systems and modern sensors ([d04133f](https://github.com/jakepanlilio2000/DeskBolt/commit/d04133f))
 
 Each release lists the project commits included since the previous release.
 
